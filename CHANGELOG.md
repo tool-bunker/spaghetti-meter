@@ -4,6 +4,16 @@ All notable changes to Spaghetti Meter are documented here. The format follows [
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-11-28
+
+### Added
+
+- Add an independent, report-only CI review using the published Code Buster 0.15.0 Action pinned to its immutable source commit, with visible advisories and downloadable JSON/SARIF reports, without frontend or GUI dependency installation.
+
+### Changed
+
+- Upgrade the bundled, checksum-verified Code Buster engine from 0.14.5 to 0.15.0 and refresh third-party notices. Keep the existing scoring formula unchanged.
+
 ## [0.1.5] - 2026-11-17
 
 ### Fixed

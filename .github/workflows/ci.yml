@@ -24,7 +24,7 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
 
       - name: Install Linux build dependencies
         run: |
@@ -32,7 +32,7 @@ jobs:
           sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf xdg-utils
 
       - name: Set up Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: 20
           cache: npm
@@ -76,3 +76,27 @@ jobs:
 
       - name: Smoke-test native build
         run: npm run tauri build -- --debug --no-bundle
+
+  code-review:
+    name: Code Buster review (report-only)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      # This scan needs neither npm dependencies nor GUI/native build packages.
+      - name: Review Rust and supported frontend source
+        id: review
+        uses: tool-bunker/code-buster@e0ded64742f0ce95467a3787fd2db04adf68b1ba # v0.15.0
+        with:
+          advisory: 'true'
+          fail-on-issues: 'false'
+      - name: Preserve JSON and SARIF reports
+        if: ${{ always() && steps.review.outputs.report-directory != '' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: code-buster-reports
+          path: ${{ steps.review.outputs.report-directory }}
+          if-no-files-found: error
