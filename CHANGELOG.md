@@ -4,6 +4,8 @@ All notable changes to Spaghetti Meter are documented here. The format follows [
 
 ## [Unreleased]
 
+## [0.1.7] - 2026-12-12
+
 ### Changed
 
 - Update the bundled Code Buster engine and the CI review Action to 1.0.0. Detection and advisory changes can affect scores. The scoring formula is unchanged.
