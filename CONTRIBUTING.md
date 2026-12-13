@@ -61,13 +61,13 @@ If a change affects one specific path, also include a focused reproduction or sm
 For startup failures, include the on-screen startup phase and error, application version, and operating-system version. A window opening is not sufficient smoke-test evidence: confirm that the welcome screen actually renders from the packaged app's origin. HTTP preview does not exercise macOS `tauri://localhost` asset resolution.
 
 CI also has an independent, lightweight Code Buster review job. It uses the
-checksum-verified published engine `1.0.1` to scan the repository's Rust and
+checksum-verified published engine `1.0.2` to scan the repository's Rust and
 supported frontend source, including advisories, without installing npm or GUI
 dependencies. JSON and SARIF reports are retained as workflow artifacts; findings
 are initially report-only for human review, while scanner/setup failures still
 fail the job. This does not change the bundled sidecar pin or native build gates.
 
-The workflow pins the Code Buster Action's `v1.0.1` source commit. Its engine
+The workflow pins the Code Buster Action's `v1.0.2` source commit. Its engine
 version defaults to that checkout's Cargo package version. The Action shares
 Code Buster's release stream; its CI engine pin and the app's bundled sidecar
 pin remain independent.

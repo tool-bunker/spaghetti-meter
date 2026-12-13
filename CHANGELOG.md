@@ -4,6 +4,10 @@ All notable changes to Spaghetti Meter are documented here. The format follows [
 
 ## [Unreleased]
 
+### Changed
+
+- Bundle Code Buster 1.0.2 and use its matching CI Action. Improved Python and Nim dependency checks may change scan results. The scoring formula is unchanged.
+
 ## [0.1.9] - 2026-12-13
 
 ### Maintenance
