@@ -4,6 +4,8 @@ All notable changes to Spaghetti Meter are documented here. The format follows [
 
 ## [Unreleased]
 
+## [0.1.9] - 2026-12-13
+
 ### Maintenance
 
 - Audit the desktop Rust lockfile in CI for vulnerabilities and yanked releases. Update Serde and `pin-project-lite` to replace four yanked versions.
