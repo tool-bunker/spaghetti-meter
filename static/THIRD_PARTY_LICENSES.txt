@@ -660,46 +660,6 @@ COMPONENT INVENTORY
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/anyhow/1.0.104 (https://github.com/dtolnay/anyhow)
   Authors: David Tolnay <dtolnay@gmail.com>
-- cargo:async-broadcast@0.7.2
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/async-broadcast/0.7.2 (https://github.com/smol-rs/async-broadcast)
-  Authors: Stjepan Glavina <stjepang@gmail.com>, Yoshua Wuyts <yoshuawuyts@gmail.com>, Zeeshan Ali Khan <zeeshanak@gnome.org>
-- cargo:async-channel@2.5.0
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/async-channel/2.5.0 (https://github.com/smol-rs/async-channel)
-  Authors: Stjepan Glavina <stjepang@gmail.com>
-- cargo:async-executor@1.14.1
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/async-executor/1.14.1 (https://github.com/smol-rs/async-executor)
-  Authors: Stjepan Glavina <stjepang@gmail.com>, John Nunley <dev@notgull.net>
-- cargo:async-io@2.6.0
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/async-io/2.6.0 (https://github.com/smol-rs/async-io)
-  Authors: Stjepan Glavina <stjepang@gmail.com>
-- cargo:async-lock@3.5.0
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/async-lock/3.5.0 (https://github.com/smol-rs/async-lock)
-  Authors: Stjepan Glavina <stjepang@gmail.com>
-- cargo:async-process@2.5.0
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/async-process/2.5.0 (https://github.com/smol-rs/async-process)
-  Authors: Stjepan Glavina <stjepang@gmail.com>
-- cargo:async-recursion@1.2.0
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/async-recursion/1.2.0 (https://github.com/dcchut/async-recursion)
-  Authors: Robert Usher <266585+dcchut@users.noreply.github.com>
-- cargo:async-signal@0.2.14
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/async-signal/0.2.14 (https://github.com/smol-rs/async-signal)
-  Authors: John Nunley <dev@notgull.net>
-- cargo:async-task@4.7.1
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/async-task/4.7.1 (https://github.com/smol-rs/async-task)
-  Authors: Stjepan Glavina <stjepang@gmail.com>
-- cargo:async-trait@0.1.92
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/async-trait/0.1.92 (https://github.com/dtolnay/async-trait)
-  Authors: David Tolnay <dtolnay@gmail.com>
 - cargo:atk-sys@0.18.2
   License: MIT
   Source: https://crates.io/crates/atk-sys/0.18.2 (https://github.com/gtk-rs/gtk3-rs)
@@ -748,9 +708,6 @@ COMPONENT INVENTORY
   License: MIT
   Source: https://crates.io/crates/block2/0.6.2 (https://github.com/madsmtm/objc2)
   Authors: Mads Marquart <mads@marquart.dk>
-- cargo:blocking@1.7.0
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/blocking/1.7.0 (https://github.com/smol-rs/blocking)
 - cargo:brotli-decompressor@6.0.1
   License: BSD-3-Clause/MIT
   Source: https://crates.io/crates/brotli-decompressor/6.0.1 (https://github.com/dropbox/rust-brotli-decompressor)
@@ -816,10 +773,6 @@ COMPONENT INVENTORY
   License: MIT
   Source: https://crates.io/crates/combine/4.6.9 (https://github.com/Marwes/combine)
   Authors: Markus Westerlind <marwes91@gmail.com>
-- cargo:concurrent-queue@2.5.0
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/concurrent-queue/2.5.0 (https://github.com/smol-rs/concurrent-queue)
-  Authors: Stjepan Glavina <stjepang@gmail.com>, Taiki Endo <te316e89@gmail.com>, John Nunley <dev@notgull.net>
 - cargo:cookie@0.18.4
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/cookie/0.18.4 (https://github.com/SergioBenitez/cookie-rs)
@@ -969,18 +922,6 @@ COMPONENT INVENTORY
   License: (Apache-2.0 OR MIT) AND BSD-3-Clause
   Source: https://crates.io/crates/encoding_rs/0.8.35 (https://github.com/hsivonen/encoding_rs)
   Authors: Henri Sivonen <hsivonen@hsivonen.fi>
-- cargo:endi@1.1.1
-  License: MIT
-  Source: https://crates.io/crates/endi/1.1.1 (https://github.com/zeenix/endi)
-  Authors: Zeeshan Ali Khan <zeenix@gmail.com>
-- cargo:enumflags2@0.7.12
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/enumflags2/0.7.12 (https://github.com/meithecatte/enumflags2)
-  Authors: maik klein <maikklein@googlemail.com>, Maja Kądziołka <maya@compilercrim.es>
-- cargo:enumflags2_derive@0.7.12
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/enumflags2_derive/0.7.12 (https://github.com/meithecatte/enumflags2)
-  Authors: maik klein <maikklein@googlemail.com>, Maja Kądziołka <maya@compilercrim.es>
 - cargo:equivalent@1.0.3
   License: Apache-2.0 OR MIT
   Source: https://crates.io/crates/equivalent/1.0.3 (https://github.com/indexmap-rs/equivalent)
@@ -992,14 +933,6 @@ COMPONENT INVENTORY
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/errno/0.3.14 (https://github.com/lambda-fairy/rust-errno)
   Authors: Chris Wong <lambda.fairy@gmail.com>, Dan Gohman <dev@sunfishcode.online>
-- cargo:event-listener-strategy@0.5.4
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/event-listener-strategy/0.5.4 (https://github.com/smol-rs/event-listener-strategy)
-  Authors: John Nunley <dev@notgull.net>
-- cargo:event-listener@5.4.2
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/event-listener/5.4.2 (https://github.com/smol-rs/event-listener)
-  Authors: Stjepan Glavina <stjepang@gmail.com>, John Nunley <dev@notgull.net>
 - cargo:fastrand@2.5.0
   License: Apache-2.0 OR MIT
   Source: https://crates.io/crates/fastrand/2.5.0 (https://github.com/smol-rs/fastrand)
@@ -1052,10 +985,6 @@ COMPONENT INVENTORY
 - cargo:futures-io@0.3.34
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/futures-io/0.3.34 (https://github.com/rust-lang/futures-rs)
-- cargo:futures-lite@2.6.1
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/futures-lite/2.6.1 (https://github.com/smol-rs/futures-lite)
-  Authors: Stjepan Glavina <stjepang@gmail.com>, Contributors to futures-rs
 - cargo:futures-macro@0.3.34
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/futures-macro/0.3.34 (https://github.com/rust-lang/futures-rs)
@@ -1162,9 +1091,6 @@ COMPONENT INVENTORY
 - cargo:heck@0.5.0
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/heck/0.5.0 (https://github.com/withoutboats/heck)
-- cargo:hermit-abi@0.5.3
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/hermit-abi/0.5.3 (https://github.com/hermit-os/hermit-rs)
 - cargo:hex@0.4.3
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/hex/0.4.3 (https://github.com/KokaKiwi/rust-hex)
@@ -1355,10 +1281,6 @@ COMPONENT INVENTORY
   License: MIT
   Source: https://crates.io/crates/libredox/0.1.25 (https://gitlab.redox-os.org/redox-os/libredox.git)
   Authors: 4lDO2 <4lDO2@protonmail.com>
-- cargo:linux-raw-sys@0.12.1
-  License: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
-  Source: https://crates.io/crates/linux-raw-sys/0.12.1 (https://github.com/sunfishcode/linux-raw-sys)
-  Authors: Dan Gohman <dev@sunfishcode.online>
 - cargo:litemap@0.8.3
   License: Unicode-3.0
   Source: https://crates.io/crates/litemap/0.8.3 (https://github.com/unicode-org/icu4x)
@@ -1500,10 +1422,6 @@ COMPONENT INVENTORY
   License: MPL-2.0
   Source: https://crates.io/crates/option-ext/0.2.0 (https://github.com/soc/option-ext.git)
   Authors: Simon Ochsenreither <simon@ochsenreither.de>
-- cargo:ordered-stream@0.2.0
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/ordered-stream/0.2.0 (https://github.com/danieldg/ordered-stream)
-  Authors: Daniel De Graaf <code@danieldg.net>, Zeeshan Ali Khan <zeeshanak@gnome.org>
 - cargo:os_pipe@1.2.3
   License: MIT
   Source: https://crates.io/crates/os_pipe/1.2.3 (https://github.com/oconnor663/os_pipe.rs)
@@ -1516,10 +1434,6 @@ COMPONENT INVENTORY
   License: MIT
   Source: https://crates.io/crates/pango/0.18.3 (https://github.com/gtk-rs/gtk-rs-core)
   Authors: The gtk-rs Project Developers
-- cargo:parking@2.2.1
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/parking/2.2.1 (https://github.com/smol-rs/parking)
-  Authors: Stjepan Glavina <stjepang@gmail.com>, The Rust Project Developers
 - cargo:parking_lot@0.12.5
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/parking_lot/0.12.5 (https://github.com/Amanieu/parking_lot)
@@ -1548,13 +1462,9 @@ COMPONENT INVENTORY
   License: MIT
   Source: https://crates.io/crates/phf_shared/0.13.1 (https://github.com/rust-phf/rust-phf)
   Authors: Steven Fackler <sfackler@gmail.com>
-- cargo:pin-project-lite@0.2.17
+- cargo:pin-project-lite@0.2.19
   License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/pin-project-lite/0.2.17 (https://github.com/taiki-e/pin-project-lite)
-- cargo:piper@0.2.5
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/piper/0.2.5 (https://github.com/smol-rs/piper)
-  Authors: Stjepan Glavina <stjepang@gmail.com>, John Nunley <dev@notgull.net>
+  Source: https://crates.io/crates/pin-project-lite/0.2.19 (https://github.com/taiki-e/pin-project-lite)
 - cargo:plist@1.10.1
   License: MIT
   Source: https://crates.io/crates/plist/1.10.1 (https://github.com/ebarnard/rust-plist/)
@@ -1567,10 +1477,6 @@ COMPONENT INVENTORY
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/png/0.18.1 (https://github.com/image-rs/image-png)
   Authors: The image-rs Developers
-- cargo:polling@3.11.0
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/polling/3.11.0 (https://github.com/smol-rs/polling)
-  Authors: Stjepan Glavina <stjepang@gmail.com>, John Nunley <dev@notgull.net>
 - cargo:portable-atomic-util@0.2.8
   License: Apache-2.0 OR MIT
   Source: https://crates.io/crates/portable-atomic-util/0.2.8 (https://github.com/taiki-e/portable-atomic-util)
@@ -1670,10 +1576,6 @@ COMPONENT INVENTORY
   License: Apache-2.0 OR MIT
   Source: https://crates.io/crates/rustc-hash/2.1.3 (https://github.com/rust-lang/rustc-hash)
   Authors: The Rust Project Developers
-- cargo:rustix@1.1.6
-  License: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
-  Source: https://crates.io/crates/rustix/1.1.6 (https://github.com/bytecodealliance/rustix)
-  Authors: Dan Gohman <dev@sunfishcode.online>, Jakub Konka <kubkon@jakubkonka.com>
 - cargo:rustversion@1.0.23
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/rustversion/1.0.23 (https://github.com/dtolnay/rustversion)
@@ -1714,17 +1616,17 @@ COMPONENT INVENTORY
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/serde-untagged/0.1.9 (https://github.com/dtolnay/serde-untagged)
   Authors: David Tolnay <dtolnay@gmail.com>
-- cargo:serde@1.0.229
+- cargo:serde@1.0.230
   License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/serde/1.0.229 (https://github.com/serde-rs/serde)
+  Source: https://crates.io/crates/serde/1.0.230 (https://github.com/serde-rs/serde)
   Authors: Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>
-- cargo:serde_core@1.0.229
+- cargo:serde_core@1.0.230
   License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/serde_core/1.0.229 (https://github.com/serde-rs/serde)
+  Source: https://crates.io/crates/serde_core/1.0.230 (https://github.com/serde-rs/serde)
   Authors: Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>
-- cargo:serde_derive@1.0.229
+- cargo:serde_derive@1.0.230
   License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/serde_derive/1.0.229 (https://github.com/serde-rs/serde)
+  Source: https://crates.io/crates/serde_derive/1.0.230 (https://github.com/serde-rs/serde)
   Authors: Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>
 - cargo:serde_derive_internals@0.29.1
   License: MIT OR Apache-2.0
@@ -1872,10 +1774,6 @@ COMPONENT INVENTORY
   License: Apache-2.0 OR MIT
   Source: https://crates.io/crates/tauri-plugin-fs/2.7.1 (https://github.com/tauri-apps/plugins-workspace)
   Authors: Tauri Programme within The Commons Conservancy
-- cargo:tauri-plugin-opener@2.5.5
-  License: Apache-2.0 OR MIT
-  Source: https://crates.io/crates/tauri-plugin-opener/2.5.5 (https://github.com/tauri-apps/plugins-workspace)
-  Authors: Tauri Programme within The Commons Conservancy
 - cargo:tauri-plugin-shell@2.3.6
   License: Apache-2.0 OR MIT
   Source: https://crates.io/crates/tauri-plugin-shell/2.3.6 (https://github.com/tauri-apps/plugins-workspace)
@@ -1896,10 +1794,6 @@ COMPONENT INVENTORY
   License: Apache-2.0 OR MIT
   Source: https://crates.io/crates/tauri/2.12.4 (https://github.com/tauri-apps/tauri)
   Authors: Tauri Programme within The Commons Conservancy
-- cargo:tempfile@3.27.0
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/tempfile/3.27.0 (https://github.com/Stebalien/tempfile)
-  Authors: Steven Allen <steven@stebalien.com>, The Rust Project Developers, Ashley Mannix <ashleymannix@live.com.au>, Jason White <me@jasonwhite.io>
 - cargo:tendril@0.5.1
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/tendril/0.5.1 (https://github.com/servo/html5ever)
@@ -1999,10 +1893,6 @@ COMPONENT INVENTORY
   License: MIT
   Source: https://crates.io/crates/tower/0.5.3 (https://github.com/tower-rs/tower)
   Authors: Tower Maintainers <team@tower-rs.com>
-- cargo:tracing-attributes@0.1.31
-  License: MIT
-  Source: https://crates.io/crates/tracing-attributes/0.1.31 (https://github.com/tokio-rs/tracing)
-  Authors: Tokio Contributors <team@tokio.rs>, Eliza Weisman <eliza@buoyant.io>, David Barsky <dbarsky@amazon.com>
 - cargo:tracing-core@0.1.36
   License: MIT
   Source: https://crates.io/crates/tracing-core/0.1.36 (https://github.com/tokio-rs/tracing)
@@ -2025,10 +1915,6 @@ COMPONENT INVENTORY
 - cargo:typenum@1.20.1
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/typenum/1.20.1 (https://github.com/paholg/typenum)
-- cargo:uds_windows@1.2.1
-  License: MIT
-  Source: https://crates.io/crates/uds_windows/1.2.1 (https://github.com/haraldh/rust_uds_windows)
-  Authors: Azure IoT Edge Devs, Harald Hoyer <harald@redhat.com>
 - cargo:unicode-ident@1.0.27
   License: (MIT OR Apache-2.0) AND Unicode-3.0
   Source: https://crates.io/crates/unicode-ident/1.0.27 (https://github.com/dtolnay/unicode-ident)
@@ -2138,22 +2024,12 @@ COMPONENT INVENTORY
   License: Apache-2.0 OR MIT
   Source: https://crates.io/crates/window-vibrancy/0.8.1 (https://github.com/tauri-apps/tauri-plugin-vibrancy)
   Authors: Tauri Programme within The Commons Conservancy
-- cargo:windows-collections@0.2.0
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/windows-collections/0.2.0 (https://github.com/microsoft/windows-rs)
 - cargo:windows-collections@0.3.2
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-collections/0.3.2 (https://github.com/microsoft/windows-rs)
-- cargo:windows-core@0.61.2
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/windows-core/0.61.2 (https://github.com/microsoft/windows-rs)
-  Authors: Microsoft
 - cargo:windows-core@0.62.2
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-core/0.62.2 (https://github.com/microsoft/windows-rs)
-- cargo:windows-future@0.2.1
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/windows-future/0.2.1 (https://github.com/microsoft/windows-rs)
 - cargo:windows-future@0.3.2
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-future/0.3.2 (https://github.com/microsoft/windows-rs)
@@ -2163,30 +2039,15 @@ COMPONENT INVENTORY
 - cargo:windows-interface@0.59.3
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-interface/0.59.3 (https://github.com/microsoft/windows-rs)
-- cargo:windows-link@0.1.3
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/windows-link/0.1.3 (https://github.com/microsoft/windows-rs)
-  Authors: Microsoft
 - cargo:windows-link@0.2.1
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-link/0.2.1 (https://github.com/microsoft/windows-rs)
-- cargo:windows-numerics@0.2.0
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/windows-numerics/0.2.0 (https://github.com/microsoft/windows-rs)
 - cargo:windows-numerics@0.3.1
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-numerics/0.3.1 (https://github.com/microsoft/windows-rs)
-- cargo:windows-result@0.3.4
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/windows-result/0.3.4 (https://github.com/microsoft/windows-rs)
-  Authors: Microsoft
 - cargo:windows-result@0.4.1
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-result/0.4.1 (https://github.com/microsoft/windows-rs)
-- cargo:windows-strings@0.4.2
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/windows-strings/0.4.2 (https://github.com/microsoft/windows-rs)
-  Authors: Microsoft
 - cargo:windows-strings@0.5.1
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-strings/0.5.1 (https://github.com/microsoft/windows-rs)
@@ -2208,20 +2069,12 @@ COMPONENT INVENTORY
 - cargo:windows-targets@0.53.5
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-targets/0.53.5 (https://github.com/microsoft/windows-rs)
-- cargo:windows-threading@0.1.0
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/windows-threading/0.1.0 (https://github.com/microsoft/windows-rs)
-  Authors: Microsoft
 - cargo:windows-threading@0.2.1
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-threading/0.2.1 (https://github.com/microsoft/windows-rs)
 - cargo:windows-version@0.1.7
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows-version/0.1.7 (https://github.com/microsoft/windows-rs)
-- cargo:windows@0.61.3
-  License: MIT OR Apache-2.0
-  Source: https://crates.io/crates/windows/0.61.3 (https://github.com/microsoft/windows-rs)
-  Authors: Microsoft
 - cargo:windows@0.62.2
   License: MIT OR Apache-2.0
   Source: https://crates.io/crates/windows/0.62.2 (https://github.com/microsoft/windows-rs)
@@ -2280,9 +2133,6 @@ COMPONENT INVENTORY
 - cargo:winnow@0.5.40
   License: MIT
   Source: https://crates.io/crates/winnow/0.5.40 (https://github.com/winnow-rs/winnow)
-- cargo:winnow@0.7.15
-  License: MIT
-  Source: https://crates.io/crates/winnow/0.7.15 (https://github.com/winnow-rs/winnow)
 - cargo:winnow@1.0.4
   License: MIT
   Source: https://crates.io/crates/winnow/1.0.4 (https://github.com/winnow-rs/winnow)
@@ -2314,18 +2164,6 @@ COMPONENT INVENTORY
   License: Unicode-3.0
   Source: https://crates.io/crates/yoke/0.8.3 (https://github.com/unicode-org/icu4x)
   Authors: Manish Goregaokar <manishsmail@gmail.com>
-- cargo:zbus@5.13.2
-  License: MIT
-  Source: https://crates.io/crates/zbus/5.13.2 (https://github.com/z-galaxy/zbus/)
-  Authors: Zeeshan Ali Khan <zeeshanak@gnome.org>
-- cargo:zbus_macros@5.13.2
-  License: MIT
-  Source: https://crates.io/crates/zbus_macros/5.13.2 (https://github.com/z-galaxy/zbus/)
-  Authors: Marc-André Lureau <marcandre.lureau@redhat.com>, Zeeshan Ali Khan <zeeshanak@gnome.org>
-- cargo:zbus_names@4.3.1
-  License: MIT
-  Source: https://crates.io/crates/zbus_names/4.3.1 (https://github.com/z-galaxy/zbus/)
-  Authors: Zeeshan Ali Khan <zeeshanak@gnome.org>
 - cargo:zerofrom-derive@0.1.8
   License: Unicode-3.0
   Source: https://crates.io/crates/zerofrom-derive/0.1.8 (https://github.com/unicode-org/icu4x)
@@ -2353,18 +2191,6 @@ COMPONENT INVENTORY
   License: MIT
   Source: https://crates.io/crates/zmij/1.0.23 (https://github.com/dtolnay/zmij)
   Authors: David Tolnay <dtolnay@gmail.com>
-- cargo:zvariant@5.9.2
-  License: MIT
-  Source: https://crates.io/crates/zvariant/5.9.2 (https://github.com/z-galaxy/zbus/)
-  Authors: Zeeshan Ali Khan <zeeshanak@gnome.org>
-- cargo:zvariant_derive@5.9.2
-  License: MIT
-  Source: https://crates.io/crates/zvariant_derive/5.9.2 (https://github.com/z-galaxy/zbus/)
-  Authors: Zeeshan Ali Khan <zeeshanak@gnome.org>
-- cargo:zvariant_utils@3.3.0
-  License: MIT
-  Source: https://crates.io/crates/zvariant_utils/3.3.0 (https://github.com/z-galaxy/zbus/)
-  Authors: Zeeshan Ali Khan <zeeshanak@gnome.org>, turbocooler <turbocooler@cocaine.ninja>
 - npm:@dimforge/rapier2d-compat@0.0.0-b716d37-20260925
   License: Apache-2.0
   Source: https://registry.npmjs.org/@dimforge/rapier2d-compat/-/rapier2d-compat-0.0.0-b716d37-20260925.tgz
@@ -2390,9 +2216,6 @@ COMPONENT INVENTORY
 - npm:@tauri-apps/plugin-fs@2.7.1
   License: MIT OR Apache-2.0
   Source: https://registry.npmjs.org/@tauri-apps/plugin-fs/-/plugin-fs-2.7.1.tgz
-- npm:@tauri-apps/plugin-opener@2.5.5
-  License: MIT OR Apache-2.0
-  Source: https://registry.npmjs.org/@tauri-apps/plugin-opener/-/plugin-opener-2.5.5.tgz
 - npm:@types/earcut@3.0.0
   License: MIT
   Source: https://registry.npmjs.org/@types/earcut/-/earcut-3.0.0.tgz
@@ -2764,7 +2587,7 @@ SOFTWARE.
 --------------------------------------------------------------------------------
 
 Notice 5
-Used by: bundled:code-buster/cargo:arbitrary@1.5.0 (LICENSE-APACHE), bundled:code-buster/cargo:bitflags@2.13.2 (LICENSE-APACHE), bundled:code-buster/cargo:bstr@1.13.1 (LICENSE-APACHE), bundled:code-buster/cargo:bumpalo@3.20.3 (LICENSE-APACHE), bundled:code-buster/cargo:cfg-if@1.0.5 (LICENSE-APACHE), bundled:code-buster/cargo:core_detect@1.0.0 (LICENSE-APACHE), bundled:code-buster/cargo:crossbeam-channel@0.5.17 (LICENSE-APACHE), bundled:code-buster/cargo:crossbeam-deque@0.8.8 (LICENSE-APACHE), bundled:code-buster/cargo:crossbeam-epoch@0.9.21 (LICENSE-APACHE), bundled:code-buster/cargo:crossbeam-utils@0.8.23 (LICENSE-APACHE), bundled:code-buster/cargo:derive_arbitrary@1.5.0 (LICENSE-APACHE), bundled:code-buster/cargo:either@1.19.0 (LICENSE-APACHE), bundled:code-buster/cargo:encoding_rs_io@0.1.8 (LICENSE-APACHE), bundled:code-buster/cargo:equivalent@1.0.2 (LICENSE-APACHE), bundled:code-buster/cargo:errno@0.3.14 (LICENSE-APACHE), bundled:code-buster/cargo:fastrand@2.5.0 (LICENSE-APACHE), bundled:code-buster/cargo:hashbrown@0.14.5 (LICENSE-APACHE), bundled:code-buster/cargo:hashbrown@0.17.1 (LICENSE-APACHE), bundled:code-buster/cargo:heck@0.5.0 (LICENSE-APACHE), bundled:code-buster/cargo:indexmap@2.14.2 (LICENSE-APACHE), bundled:code-buster/cargo:itertools@0.11.0 (LICENSE-APACHE), bundled:code-buster/cargo:js-sys@0.3.106 (LICENSE-APACHE), bundled:code-buster/cargo:lazy_static@1.5.1 (LICENSE-APACHE), bundled:code-buster/cargo:linux-raw-sys@0.12.1 (LICENSE-APACHE), bundled:code-buster/cargo:lock_api@0.4.14 (LICENSE-APACHE), bundled:code-buster/cargo:log@0.4.35 (LICENSE-APACHE), bundled:code-buster/cargo:num-traits@0.2.19 (LICENSE-APACHE), bundled:code-buster/cargo:once_cell@1.21.4 (LICENSE-APACHE), bundled:code-buster/cargo:parking_lot@0.12.5 (LICENSE-APACHE), bundled:code-buster/cargo:parking_lot_core@0.9.12 (LICENSE-APACHE), bundled:code-buster/cargo:rayon-core@1.13.0 (LICENSE-APACHE), bundled:code-buster/cargo:rayon@1.12.0 (LICENSE-APACHE), bundled:code-buster/cargo:regex-automata@0.4.18 (LICENSE-APACHE), bundled:code-buster/cargo:regex-syntax@0.8.11 (LICENSE-APACHE), bundled:code-buster/cargo:regex@1.13.1 (LICENSE-APACHE), bundled:code-buster/cargo:rustix@1.1.6 (LICENSE-APACHE), bundled:code-buster/cargo:scopeguard@1.2.0 (LICENSE-APACHE), bundled:code-buster/cargo:smallvec@1.16.5 (LICENSE-APACHE), bundled:code-buster/cargo:tempfile@3.27.0 (LICENSE-APACHE), bundled:code-buster/cargo:term_size@0.3.2 (LICENSE-APACHE), bundled:code-buster/cargo:unicode-width@0.2.2 (LICENSE-APACHE), bundled:code-buster/cargo:wasm-bindgen-macro-support@0.2.129 (LICENSE-APACHE), bundled:code-buster/cargo:wasm-bindgen-macro@0.2.129 (LICENSE-APACHE), bundled:code-buster/cargo:wasm-bindgen-shared@0.2.129 (LICENSE-APACHE), bundled:code-buster/cargo:wasm-bindgen@0.2.129 (LICENSE-APACHE), cargo:async-channel@2.5.0 (LICENSE-APACHE), cargo:async-executor@1.14.1 (LICENSE-APACHE), cargo:async-io@2.6.0 (LICENSE-APACHE), cargo:async-lock@3.5.0 (LICENSE-APACHE), cargo:async-process@2.5.0 (LICENSE-APACHE), cargo:async-recursion@1.2.0 (LICENSE-APACHE), cargo:async-signal@0.2.14 (LICENSE-APACHE), cargo:async-task@4.7.1 (LICENSE-APACHE), cargo:atomic-waker@1.1.2 (LICENSE-APACHE), cargo:base64@0.21.7 (LICENSE-APACHE), cargo:base64@0.22.1 (LICENSE-APACHE), cargo:base64@0.23.1 (LICENSE-APACHE), cargo:bitflags@1.3.2 (LICENSE-APACHE), cargo:bitflags@2.13.2 (LICENSE-APACHE), cargo:blocking@1.7.0 (LICENSE-APACHE), cargo:bs58@0.5.1 (LICENSE-APACHE), cargo:bumpalo@3.20.3 (LICENSE-APACHE), cargo:camino@1.2.6 (LICENSE-APACHE), cargo:cfg-if@1.0.5 (LICENSE-APACHE), cargo:concurrent-queue@2.5.0 (LICENSE-APACHE), cargo:core-foundation-sys@0.8.7 (LICENSE-APACHE), cargo:core-foundation@0.10.1 (LICENSE-APACHE), cargo:core-graphics-types@0.2.0 (LICENSE-APACHE), cargo:core-graphics@0.25.0 (LICENSE-APACHE), cargo:crossbeam-channel@0.5.17 (LICENSE-APACHE), cargo:crossbeam-utils@0.8.23 (LICENSE-APACHE), cargo:displaydoc@0.2.7 (LICENSE-APACHE), cargo:equivalent@1.0.3 (LICENSE-APACHE), cargo:errno@0.3.14 (LICENSE-APACHE), cargo:event-listener-strategy@0.5.4 (LICENSE-APACHE), cargo:event-listener@5.4.2 (LICENSE-APACHE), cargo:fastrand@2.5.0 (LICENSE-APACHE), cargo:flate2@1.1.10 (LICENSE-APACHE), cargo:fnv@1.0.7 (LICENSE-APACHE), cargo:form_urlencoded@1.2.3 (LICENSE-APACHE), cargo:futures-lite@2.6.1 (LICENSE-APACHE), cargo:glob@0.3.4 (LICENSE-APACHE), cargo:hashbrown@0.12.3 (LICENSE-APACHE), cargo:hashbrown@0.17.1 (LICENSE-APACHE), cargo:heck@0.4.1 (LICENSE-APACHE), cargo:heck@0.5.0 (LICENSE-APACHE), cargo:hermit-abi@0.5.3 (LICENSE-APACHE), cargo:html5ever@0.39.0 (LICENSE-APACHE), cargo:httparse@1.10.1 (LICENSE-APACHE), cargo:idna@1.1.0 (LICENSE-APACHE), cargo:idna_adapter@1.2.2 (LICENSE-APACHE), cargo:indexmap@1.9.3 (LICENSE-APACHE), cargo:indexmap@2.14.2 (LICENSE-APACHE), cargo:jni@0.21.1 (LICENSE-APACHE), cargo:js-sys@0.3.106 (LICENSE-APACHE), cargo:keyboard-types@0.8.3 (LICENSE-APACHE), cargo:libappindicator@0.9.0 (LICENSE-APACHE), cargo:linux-raw-sys@0.12.1 (LICENSE-APACHE), cargo:lock_api@0.4.14 (LICENSE-APACHE), cargo:log@0.4.34 (LICENSE-APACHE), cargo:markup5ever@0.39.0 (LICENSE-APACHE), cargo:mime@0.3.17 (LICENSE-APACHE), cargo:muda@0.20.0 (LICENSE-APACHE), cargo:num-traits@0.2.19 (LICENSE-APACHE), cargo:once_cell@1.21.4 (LICENSE-APACHE), cargo:ordered-stream@0.2.0 (LICENSE-APACHE), cargo:parking@2.2.1 (LICENSE-APACHE), cargo:parking_lot@0.12.5 (LICENSE-APACHE), cargo:parking_lot_core@0.9.12 (LICENSE-APACHE), cargo:percent-encoding@2.3.2 (LICENSE-APACHE), cargo:piper@0.2.5 (LICENSE-APACHE), cargo:png@0.17.16 (LICENSE-APACHE), cargo:png@0.18.1 (LICENSE-APACHE), cargo:polling@3.11.0 (LICENSE-APACHE), cargo:regex-automata@0.4.18 (LICENSE-APACHE), cargo:regex-syntax@0.8.11 (LICENSE-APACHE), cargo:regex@1.13.1 (LICENSE-APACHE), cargo:rustix@1.1.6 (LICENSE-APACHE), cargo:scopeguard@1.2.0 (LICENSE-APACHE), cargo:serde_with@3.24.0 (LICENSE-APACHE), cargo:serde_with_macros@3.24.0 (LICENSE-APACHE), cargo:servo_arc@0.4.3 (LICENSE-APACHE), cargo:signal-hook-registry@1.4.8 (LICENSE-APACHE), cargo:signal-hook@0.4.5 (LICENSE-APACHE), cargo:smallvec@1.16.3 (LICENSE-APACHE), cargo:socket2@0.6.5 (LICENSE-APACHE), cargo:stable_deref_trait@1.2.1 (LICENSE-APACHE), cargo:string_cache@0.9.0 (LICENSE-APACHE), cargo:syn@1.0.109 (LICENSE-APACHE), cargo:tao-macros@0.1.4 (LICENSE-APACHE), cargo:tempfile@3.27.0 (LICENSE-APACHE), cargo:tendril@0.5.1 (LICENSE-APACHE), cargo:toml_datetime@0.6.3 (LICENSE-APACHE), cargo:tray-icon@0.25.1 (LICENSE-APACHE), cargo:unicode-segmentation@1.13.3 (LICENSE-APACHE), cargo:url@2.5.9 (LICENSE-APACHE), cargo:uuid@1.28.0 (LICENSE-APACHE), cargo:wasi@0.11.1+wasi-snapshot-preview1 (LICENSE-APACHE), cargo:wasip2@1.0.4+wasi-0.2.12 (LICENSE-APACHE), cargo:wasm-bindgen-futures@0.4.79 (LICENSE-APACHE), cargo:wasm-bindgen-macro-support@0.2.129 (LICENSE-APACHE), cargo:wasm-bindgen-macro@0.2.129 (LICENSE-APACHE), cargo:wasm-bindgen-shared@0.2.129 (LICENSE-APACHE), cargo:wasm-bindgen@0.2.129 (LICENSE-APACHE), cargo:web-sys@0.3.106 (LICENSE-APACHE), cargo:web_atoms@0.2.6 (LICENSE-APACHE), cargo:window-vibrancy@0.8.1 (LICENSE-APACHE), cargo:wit-bindgen@0.57.1 (LICENSE-APACHE), cargo:wry@0.57.0 (LICENSE-APACHE)
+Used by: bundled:code-buster/cargo:arbitrary@1.5.0 (LICENSE-APACHE), bundled:code-buster/cargo:bitflags@2.13.2 (LICENSE-APACHE), bundled:code-buster/cargo:bstr@1.13.1 (LICENSE-APACHE), bundled:code-buster/cargo:bumpalo@3.20.3 (LICENSE-APACHE), bundled:code-buster/cargo:cfg-if@1.0.5 (LICENSE-APACHE), bundled:code-buster/cargo:core_detect@1.0.0 (LICENSE-APACHE), bundled:code-buster/cargo:crossbeam-channel@0.5.17 (LICENSE-APACHE), bundled:code-buster/cargo:crossbeam-deque@0.8.8 (LICENSE-APACHE), bundled:code-buster/cargo:crossbeam-epoch@0.9.21 (LICENSE-APACHE), bundled:code-buster/cargo:crossbeam-utils@0.8.23 (LICENSE-APACHE), bundled:code-buster/cargo:derive_arbitrary@1.5.0 (LICENSE-APACHE), bundled:code-buster/cargo:either@1.19.0 (LICENSE-APACHE), bundled:code-buster/cargo:encoding_rs_io@0.1.8 (LICENSE-APACHE), bundled:code-buster/cargo:equivalent@1.0.2 (LICENSE-APACHE), bundled:code-buster/cargo:errno@0.3.14 (LICENSE-APACHE), bundled:code-buster/cargo:fastrand@2.5.0 (LICENSE-APACHE), bundled:code-buster/cargo:hashbrown@0.14.5 (LICENSE-APACHE), bundled:code-buster/cargo:hashbrown@0.17.1 (LICENSE-APACHE), bundled:code-buster/cargo:heck@0.5.0 (LICENSE-APACHE), bundled:code-buster/cargo:indexmap@2.14.2 (LICENSE-APACHE), bundled:code-buster/cargo:itertools@0.11.0 (LICENSE-APACHE), bundled:code-buster/cargo:js-sys@0.3.106 (LICENSE-APACHE), bundled:code-buster/cargo:lazy_static@1.5.1 (LICENSE-APACHE), bundled:code-buster/cargo:linux-raw-sys@0.12.1 (LICENSE-APACHE), bundled:code-buster/cargo:lock_api@0.4.14 (LICENSE-APACHE), bundled:code-buster/cargo:log@0.4.35 (LICENSE-APACHE), bundled:code-buster/cargo:num-traits@0.2.19 (LICENSE-APACHE), bundled:code-buster/cargo:once_cell@1.21.4 (LICENSE-APACHE), bundled:code-buster/cargo:parking_lot@0.12.5 (LICENSE-APACHE), bundled:code-buster/cargo:parking_lot_core@0.9.12 (LICENSE-APACHE), bundled:code-buster/cargo:rayon-core@1.13.0 (LICENSE-APACHE), bundled:code-buster/cargo:rayon@1.12.0 (LICENSE-APACHE), bundled:code-buster/cargo:regex-automata@0.4.18 (LICENSE-APACHE), bundled:code-buster/cargo:regex-syntax@0.8.11 (LICENSE-APACHE), bundled:code-buster/cargo:regex@1.13.1 (LICENSE-APACHE), bundled:code-buster/cargo:rustix@1.1.6 (LICENSE-APACHE), bundled:code-buster/cargo:scopeguard@1.2.0 (LICENSE-APACHE), bundled:code-buster/cargo:smallvec@1.16.5 (LICENSE-APACHE), bundled:code-buster/cargo:tempfile@3.27.0 (LICENSE-APACHE), bundled:code-buster/cargo:term_size@0.3.2 (LICENSE-APACHE), bundled:code-buster/cargo:unicode-width@0.2.2 (LICENSE-APACHE), bundled:code-buster/cargo:wasm-bindgen-macro-support@0.2.129 (LICENSE-APACHE), bundled:code-buster/cargo:wasm-bindgen-macro@0.2.129 (LICENSE-APACHE), bundled:code-buster/cargo:wasm-bindgen-shared@0.2.129 (LICENSE-APACHE), bundled:code-buster/cargo:wasm-bindgen@0.2.129 (LICENSE-APACHE), cargo:atomic-waker@1.1.2 (LICENSE-APACHE), cargo:base64@0.21.7 (LICENSE-APACHE), cargo:base64@0.22.1 (LICENSE-APACHE), cargo:base64@0.23.1 (LICENSE-APACHE), cargo:bitflags@1.3.2 (LICENSE-APACHE), cargo:bitflags@2.13.2 (LICENSE-APACHE), cargo:bs58@0.5.1 (LICENSE-APACHE), cargo:bumpalo@3.20.3 (LICENSE-APACHE), cargo:camino@1.2.6 (LICENSE-APACHE), cargo:cfg-if@1.0.5 (LICENSE-APACHE), cargo:core-foundation-sys@0.8.7 (LICENSE-APACHE), cargo:core-foundation@0.10.1 (LICENSE-APACHE), cargo:core-graphics-types@0.2.0 (LICENSE-APACHE), cargo:core-graphics@0.25.0 (LICENSE-APACHE), cargo:crossbeam-channel@0.5.17 (LICENSE-APACHE), cargo:crossbeam-utils@0.8.23 (LICENSE-APACHE), cargo:displaydoc@0.2.7 (LICENSE-APACHE), cargo:equivalent@1.0.3 (LICENSE-APACHE), cargo:errno@0.3.14 (LICENSE-APACHE), cargo:fastrand@2.5.0 (LICENSE-APACHE), cargo:flate2@1.1.10 (LICENSE-APACHE), cargo:fnv@1.0.7 (LICENSE-APACHE), cargo:form_urlencoded@1.2.3 (LICENSE-APACHE), cargo:glob@0.3.4 (LICENSE-APACHE), cargo:hashbrown@0.12.3 (LICENSE-APACHE), cargo:hashbrown@0.17.1 (LICENSE-APACHE), cargo:heck@0.4.1 (LICENSE-APACHE), cargo:heck@0.5.0 (LICENSE-APACHE), cargo:html5ever@0.39.0 (LICENSE-APACHE), cargo:httparse@1.10.1 (LICENSE-APACHE), cargo:idna@1.1.0 (LICENSE-APACHE), cargo:idna_adapter@1.2.2 (LICENSE-APACHE), cargo:indexmap@1.9.3 (LICENSE-APACHE), cargo:indexmap@2.14.2 (LICENSE-APACHE), cargo:jni@0.21.1 (LICENSE-APACHE), cargo:js-sys@0.3.106 (LICENSE-APACHE), cargo:keyboard-types@0.8.3 (LICENSE-APACHE), cargo:libappindicator@0.9.0 (LICENSE-APACHE), cargo:lock_api@0.4.14 (LICENSE-APACHE), cargo:log@0.4.34 (LICENSE-APACHE), cargo:markup5ever@0.39.0 (LICENSE-APACHE), cargo:mime@0.3.17 (LICENSE-APACHE), cargo:muda@0.20.0 (LICENSE-APACHE), cargo:num-traits@0.2.19 (LICENSE-APACHE), cargo:once_cell@1.21.4 (LICENSE-APACHE), cargo:parking_lot@0.12.5 (LICENSE-APACHE), cargo:parking_lot_core@0.9.12 (LICENSE-APACHE), cargo:percent-encoding@2.3.2 (LICENSE-APACHE), cargo:png@0.17.16 (LICENSE-APACHE), cargo:png@0.18.1 (LICENSE-APACHE), cargo:regex-automata@0.4.18 (LICENSE-APACHE), cargo:regex-syntax@0.8.11 (LICENSE-APACHE), cargo:regex@1.13.1 (LICENSE-APACHE), cargo:scopeguard@1.2.0 (LICENSE-APACHE), cargo:serde_with@3.24.0 (LICENSE-APACHE), cargo:serde_with_macros@3.24.0 (LICENSE-APACHE), cargo:servo_arc@0.4.3 (LICENSE-APACHE), cargo:signal-hook-registry@1.4.8 (LICENSE-APACHE), cargo:signal-hook@0.4.5 (LICENSE-APACHE), cargo:smallvec@1.16.3 (LICENSE-APACHE), cargo:socket2@0.6.5 (LICENSE-APACHE), cargo:stable_deref_trait@1.2.1 (LICENSE-APACHE), cargo:string_cache@0.9.0 (LICENSE-APACHE), cargo:syn@1.0.109 (LICENSE-APACHE), cargo:tao-macros@0.1.4 (LICENSE-APACHE), cargo:tendril@0.5.1 (LICENSE-APACHE), cargo:toml_datetime@0.6.3 (LICENSE-APACHE), cargo:tray-icon@0.25.1 (LICENSE-APACHE), cargo:unicode-segmentation@1.13.3 (LICENSE-APACHE), cargo:url@2.5.9 (LICENSE-APACHE), cargo:uuid@1.28.0 (LICENSE-APACHE), cargo:wasi@0.11.1+wasi-snapshot-preview1 (LICENSE-APACHE), cargo:wasip2@1.0.4+wasi-0.2.12 (LICENSE-APACHE), cargo:wasm-bindgen-futures@0.4.79 (LICENSE-APACHE), cargo:wasm-bindgen-macro-support@0.2.129 (LICENSE-APACHE), cargo:wasm-bindgen-macro@0.2.129 (LICENSE-APACHE), cargo:wasm-bindgen-shared@0.2.129 (LICENSE-APACHE), cargo:wasm-bindgen@0.2.129 (LICENSE-APACHE), cargo:web-sys@0.3.106 (LICENSE-APACHE), cargo:web_atoms@0.2.6 (LICENSE-APACHE), cargo:window-vibrancy@0.8.1 (LICENSE-APACHE), cargo:wit-bindgen@0.57.1 (LICENSE-APACHE), cargo:wry@0.57.0 (LICENSE-APACHE)
 
 Apache License
                         Version 2.0, January 2004
@@ -5431,7 +5254,7 @@ DEALINGS IN THE SOFTWARE.
 --------------------------------------------------------------------------------
 
 Notice 35
-Used by: bundled:code-buster/cargo:etcetera@0.8.0 (LICENSE-APACHE), bundled:code-buster/cargo:itoa@1.0.18 (LICENSE-APACHE), bundled:code-buster/cargo:libc@0.2.190 (LICENSE-APACHE), bundled:code-buster/cargo:proc-macro2@1.0.107 (LICENSE-APACHE), bundled:code-buster/cargo:quote@1.0.47 (LICENSE-APACHE), bundled:code-buster/cargo:semver@1.0.28 (LICENSE-APACHE), bundled:code-buster/cargo:serde@1.0.228 (LICENSE-APACHE), bundled:code-buster/cargo:serde_core@1.0.228 (LICENSE-APACHE), bundled:code-buster/cargo:serde_derive@1.0.228 (LICENSE-APACHE), bundled:code-buster/cargo:serde_json@1.0.157 (LICENSE-APACHE), bundled:code-buster/cargo:syn@2.0.119 (LICENSE-APACHE), bundled:code-buster/cargo:syn@3.0.7 (LICENSE-APACHE), bundled:code-buster/cargo:thiserror-impl@1.0.69 (LICENSE-APACHE), bundled:code-buster/cargo:thiserror-impl@2.0.21 (LICENSE-APACHE), bundled:code-buster/cargo:thiserror@1.0.69 (LICENSE-APACHE), bundled:code-buster/cargo:thiserror@2.0.21 (LICENSE-APACHE), bundled:code-buster/cargo:unicode-ident@1.0.26 (LICENSE-APACHE), bundled:code-buster/cargo:utf8parse@0.2.2 (LICENSE-APACHE), cargo:anyhow@1.0.104 (LICENSE-APACHE), cargo:async-trait@0.1.92 (LICENSE-APACHE), cargo:dtoa@1.0.11 (LICENSE-APACHE), cargo:dyn-clone@1.0.20 (LICENSE-APACHE), cargo:erased-serde@0.4.10 (LICENSE-APACHE), cargo:itoa@1.0.18 (LICENSE-APACHE), cargo:libc@0.2.191 (LICENSE-APACHE), cargo:num_enum@0.7.6 (LICENSE-APACHE), cargo:num_enum_derive@0.7.6 (LICENSE-APACHE), cargo:proc-macro2@1.0.107 (LICENSE-APACHE), cargo:quote@1.0.47 (LICENSE-APACHE), cargo:ref-cast-impl@1.0.27 (LICENSE-APACHE), cargo:ref-cast@1.0.27 (LICENSE-APACHE), cargo:rustc-hash@2.1.3 (LICENSE-APACHE), cargo:rustversion@1.0.23 (LICENSE-APACHE), cargo:semver@1.0.28 (LICENSE-APACHE), cargo:serde-untagged@0.1.9 (LICENSE-APACHE), cargo:serde@1.0.229 (LICENSE-APACHE), cargo:serde_core@1.0.229 (LICENSE-APACHE), cargo:serde_derive@1.0.229 (LICENSE-APACHE), cargo:serde_derive_internals@0.29.1 (LICENSE-APACHE), cargo:serde_json@1.0.157 (LICENSE-APACHE), cargo:serde_repr@0.1.21 (LICENSE-APACHE), cargo:syn@2.0.119 (LICENSE-APACHE), cargo:syn@3.0.9 (LICENSE-APACHE), cargo:thiserror-impl@1.0.69 (LICENSE-APACHE), cargo:thiserror-impl@2.0.21 (LICENSE-APACHE), cargo:thiserror@1.0.69 (LICENSE-APACHE), cargo:thiserror@2.0.21 (LICENSE-APACHE), cargo:typeid@1.0.3 (LICENSE-APACHE), cargo:unicode-ident@1.0.27 (LICENSE-APACHE), cargo:wasm-streams@0.5.0 (LICENSE-APACHE)
+Used by: bundled:code-buster/cargo:etcetera@0.8.0 (LICENSE-APACHE), bundled:code-buster/cargo:itoa@1.0.18 (LICENSE-APACHE), bundled:code-buster/cargo:libc@0.2.190 (LICENSE-APACHE), bundled:code-buster/cargo:proc-macro2@1.0.107 (LICENSE-APACHE), bundled:code-buster/cargo:quote@1.0.47 (LICENSE-APACHE), bundled:code-buster/cargo:semver@1.0.28 (LICENSE-APACHE), bundled:code-buster/cargo:serde@1.0.228 (LICENSE-APACHE), bundled:code-buster/cargo:serde_core@1.0.228 (LICENSE-APACHE), bundled:code-buster/cargo:serde_derive@1.0.228 (LICENSE-APACHE), bundled:code-buster/cargo:serde_json@1.0.157 (LICENSE-APACHE), bundled:code-buster/cargo:syn@2.0.119 (LICENSE-APACHE), bundled:code-buster/cargo:syn@3.0.7 (LICENSE-APACHE), bundled:code-buster/cargo:thiserror-impl@1.0.69 (LICENSE-APACHE), bundled:code-buster/cargo:thiserror-impl@2.0.21 (LICENSE-APACHE), bundled:code-buster/cargo:thiserror@1.0.69 (LICENSE-APACHE), bundled:code-buster/cargo:thiserror@2.0.21 (LICENSE-APACHE), bundled:code-buster/cargo:unicode-ident@1.0.26 (LICENSE-APACHE), bundled:code-buster/cargo:utf8parse@0.2.2 (LICENSE-APACHE), cargo:anyhow@1.0.104 (LICENSE-APACHE), cargo:dtoa@1.0.11 (LICENSE-APACHE), cargo:dyn-clone@1.0.20 (LICENSE-APACHE), cargo:erased-serde@0.4.10 (LICENSE-APACHE), cargo:itoa@1.0.18 (LICENSE-APACHE), cargo:libc@0.2.191 (LICENSE-APACHE), cargo:num_enum@0.7.6 (LICENSE-APACHE), cargo:num_enum_derive@0.7.6 (LICENSE-APACHE), cargo:proc-macro2@1.0.107 (LICENSE-APACHE), cargo:quote@1.0.47 (LICENSE-APACHE), cargo:ref-cast-impl@1.0.27 (LICENSE-APACHE), cargo:ref-cast@1.0.27 (LICENSE-APACHE), cargo:rustc-hash@2.1.3 (LICENSE-APACHE), cargo:rustversion@1.0.23 (LICENSE-APACHE), cargo:semver@1.0.28 (LICENSE-APACHE), cargo:serde-untagged@0.1.9 (LICENSE-APACHE), cargo:serde@1.0.230 (LICENSE-APACHE), cargo:serde_core@1.0.230 (LICENSE-APACHE), cargo:serde_derive@1.0.230 (LICENSE-APACHE), cargo:serde_derive_internals@0.29.1 (LICENSE-APACHE), cargo:serde_json@1.0.157 (LICENSE-APACHE), cargo:serde_repr@0.1.21 (LICENSE-APACHE), cargo:syn@2.0.119 (LICENSE-APACHE), cargo:syn@3.0.9 (LICENSE-APACHE), cargo:thiserror-impl@1.0.69 (LICENSE-APACHE), cargo:thiserror-impl@2.0.21 (LICENSE-APACHE), cargo:thiserror@1.0.69 (LICENSE-APACHE), cargo:thiserror@2.0.21 (LICENSE-APACHE), cargo:typeid@1.0.3 (LICENSE-APACHE), cargo:unicode-ident@1.0.27 (LICENSE-APACHE), cargo:wasm-streams@0.5.0 (LICENSE-APACHE)
 
 Apache License
                         Version 2.0, January 2004
@@ -5613,7 +5436,7 @@ END OF TERMS AND CONDITIONS
 --------------------------------------------------------------------------------
 
 Notice 36
-Used by: bundled:code-buster/cargo:etcetera@0.8.0 (LICENSE-MIT), bundled:code-buster/cargo:fastrand@2.5.0 (LICENSE-MIT), bundled:code-buster/cargo:home@0.5.12 (LICENSE-MIT), bundled:code-buster/cargo:itoa@1.0.18 (LICENSE-MIT), bundled:code-buster/cargo:lazy_static@1.5.1 (LICENSE-MIT), bundled:code-buster/cargo:linux-raw-sys@0.12.1 (LICENSE-MIT), bundled:code-buster/cargo:once_cell@1.21.4 (LICENSE-MIT), bundled:code-buster/cargo:pin-project-lite@0.2.19 (LICENSE-MIT), bundled:code-buster/cargo:portable-atomic@1.15.0 (LICENSE-MIT), bundled:code-buster/cargo:proc-macro2@1.0.107 (LICENSE-MIT), bundled:code-buster/cargo:quote@1.0.47 (LICENSE-MIT), bundled:code-buster/cargo:rustix@1.1.6 (LICENSE-MIT), bundled:code-buster/cargo:semver@1.0.28 (LICENSE-MIT), bundled:code-buster/cargo:serde@1.0.228 (LICENSE-MIT), bundled:code-buster/cargo:serde_core@1.0.228 (LICENSE-MIT), bundled:code-buster/cargo:serde_derive@1.0.228 (LICENSE-MIT), bundled:code-buster/cargo:serde_json@1.0.157 (LICENSE-MIT), bundled:code-buster/cargo:syn@2.0.119 (LICENSE-MIT), bundled:code-buster/cargo:syn@3.0.7 (LICENSE-MIT), bundled:code-buster/cargo:thiserror-impl@1.0.69 (LICENSE-MIT), bundled:code-buster/cargo:thiserror-impl@2.0.21 (LICENSE-MIT), bundled:code-buster/cargo:thiserror@1.0.69 (LICENSE-MIT), bundled:code-buster/cargo:thiserror@2.0.21 (LICENSE-MIT), bundled:code-buster/cargo:unicode-ident@1.0.26 (LICENSE-MIT), bundled:code-buster/cargo:zmij@1.0.23 (LICENSE-MIT), cargo:adler2@2.0.1 (LICENSE-MIT), cargo:anyhow@1.0.104 (LICENSE-MIT), cargo:async-channel@2.5.0 (LICENSE-MIT), cargo:async-executor@1.14.1 (LICENSE-MIT), cargo:async-io@2.6.0 (LICENSE-MIT), cargo:async-lock@3.5.0 (LICENSE-MIT), cargo:async-process@2.5.0 (LICENSE-MIT), cargo:async-recursion@1.2.0 (LICENSE-MIT), cargo:async-signal@0.2.14 (LICENSE-MIT), cargo:async-task@4.7.1 (LICENSE-MIT), cargo:async-trait@0.1.92 (LICENSE-MIT), cargo:atomic-waker@1.1.2 (LICENSE-MIT), cargo:blocking@1.7.0 (LICENSE-MIT), cargo:camino@1.2.6 (LICENSE-MIT), cargo:cargo-platform@0.1.9 (LICENSE-MIT), cargo:cargo_metadata@0.19.2 (LICENSE-MIT), cargo:concurrent-queue@2.5.0 (LICENSE-MIT), cargo:displaydoc@0.2.7 (LICENSE-MIT), cargo:dtoa@1.0.11 (LICENSE-MIT), cargo:dyn-clone@1.0.20 (LICENSE-MIT), cargo:endi@1.1.1 (LICENSE-MIT), cargo:erased-serde@0.4.10 (LICENSE-MIT), cargo:event-listener-strategy@0.5.4 (LICENSE-MIT), cargo:event-listener@5.4.2 (LICENSE-MIT), cargo:fastrand@2.5.0 (LICENSE-MIT), cargo:futures-lite@2.6.1 (LICENSE-MIT), cargo:hermit-abi@0.5.3 (LICENSE-MIT), cargo:itoa@1.0.18 (LICENSE-MIT), cargo:linux-raw-sys@0.12.1 (LICENSE-MIT), cargo:num_enum@0.7.6 (LICENSE-MIT), cargo:num_enum_derive@0.7.6 (LICENSE-MIT), cargo:once_cell@1.21.4 (LICENSE-MIT), cargo:ordered-stream@0.2.0 (LICENSE-MIT), cargo:parking@2.2.1 (LICENSE-MIT), cargo:pin-project-lite@0.2.17 (LICENSE-MIT), cargo:piper@0.2.5 (LICENSE-MIT), cargo:polling@3.11.0 (LICENSE-MIT), cargo:portable-atomic-util@0.2.8 (LICENSE-MIT), cargo:portable-atomic@1.15.0 (LICENSE-MIT), cargo:proc-macro-crate@1.3.1 (LICENSE-MIT), cargo:proc-macro-crate@2.0.2 (LICENSE-MIT), cargo:proc-macro-crate@3.5.0 (LICENSE-MIT), cargo:proc-macro2@1.0.107 (LICENSE-MIT), cargo:quote@1.0.47 (LICENSE-MIT), cargo:ref-cast-impl@1.0.27 (LICENSE-MIT), cargo:ref-cast@1.0.27 (LICENSE-MIT), cargo:rustc-hash@2.1.3 (LICENSE-MIT), cargo:rustix@1.1.6 (LICENSE-MIT), cargo:rustversion@1.0.23 (LICENSE-MIT), cargo:semver@1.0.28 (LICENSE-MIT), cargo:serde-untagged@0.1.9 (LICENSE-MIT), cargo:serde@1.0.229 (LICENSE-MIT), cargo:serde_core@1.0.229 (LICENSE-MIT), cargo:serde_derive@1.0.229 (LICENSE-MIT), cargo:serde_derive_internals@0.29.1 (LICENSE-MIT), cargo:serde_json@1.0.157 (LICENSE-MIT), cargo:serde_repr@0.1.21 (LICENSE-MIT), cargo:servo_arc@0.4.3 (LICENSE-MIT), cargo:syn@1.0.109 (LICENSE-MIT), cargo:syn@2.0.119 (LICENSE-MIT), cargo:syn@3.0.9 (LICENSE-MIT), cargo:thiserror-impl@1.0.69 (LICENSE-MIT), cargo:thiserror-impl@2.0.21 (LICENSE-MIT), cargo:thiserror@1.0.69 (LICENSE-MIT), cargo:thiserror@2.0.21 (LICENSE-MIT), cargo:typeid@1.0.3 (LICENSE-MIT), cargo:unicode-ident@1.0.27 (LICENSE-MIT), cargo:wasi@0.11.1+wasi-snapshot-preview1 (LICENSE-MIT), cargo:wasip2@1.0.4+wasi-0.2.12 (LICENSE-MIT), cargo:wasm-streams@0.5.0 (LICENSE-MIT), cargo:wit-bindgen@0.57.1 (LICENSE-MIT), cargo:x11-dl@2.21.0 (LICENSE-MIT), cargo:x11@2.21.0 (LICENSE-MIT), cargo:zmij@1.0.23 (LICENSE-MIT), cargo:zvariant_utils@3.3.0 (LICENSE)
+Used by: bundled:code-buster/cargo:etcetera@0.8.0 (LICENSE-MIT), bundled:code-buster/cargo:fastrand@2.5.0 (LICENSE-MIT), bundled:code-buster/cargo:home@0.5.12 (LICENSE-MIT), bundled:code-buster/cargo:itoa@1.0.18 (LICENSE-MIT), bundled:code-buster/cargo:lazy_static@1.5.1 (LICENSE-MIT), bundled:code-buster/cargo:linux-raw-sys@0.12.1 (LICENSE-MIT), bundled:code-buster/cargo:once_cell@1.21.4 (LICENSE-MIT), bundled:code-buster/cargo:pin-project-lite@0.2.19 (LICENSE-MIT), bundled:code-buster/cargo:portable-atomic@1.15.0 (LICENSE-MIT), bundled:code-buster/cargo:proc-macro2@1.0.107 (LICENSE-MIT), bundled:code-buster/cargo:quote@1.0.47 (LICENSE-MIT), bundled:code-buster/cargo:rustix@1.1.6 (LICENSE-MIT), bundled:code-buster/cargo:semver@1.0.28 (LICENSE-MIT), bundled:code-buster/cargo:serde@1.0.228 (LICENSE-MIT), bundled:code-buster/cargo:serde_core@1.0.228 (LICENSE-MIT), bundled:code-buster/cargo:serde_derive@1.0.228 (LICENSE-MIT), bundled:code-buster/cargo:serde_json@1.0.157 (LICENSE-MIT), bundled:code-buster/cargo:syn@2.0.119 (LICENSE-MIT), bundled:code-buster/cargo:syn@3.0.7 (LICENSE-MIT), bundled:code-buster/cargo:thiserror-impl@1.0.69 (LICENSE-MIT), bundled:code-buster/cargo:thiserror-impl@2.0.21 (LICENSE-MIT), bundled:code-buster/cargo:thiserror@1.0.69 (LICENSE-MIT), bundled:code-buster/cargo:thiserror@2.0.21 (LICENSE-MIT), bundled:code-buster/cargo:unicode-ident@1.0.26 (LICENSE-MIT), bundled:code-buster/cargo:zmij@1.0.23 (LICENSE-MIT), cargo:adler2@2.0.1 (LICENSE-MIT), cargo:anyhow@1.0.104 (LICENSE-MIT), cargo:atomic-waker@1.1.2 (LICENSE-MIT), cargo:camino@1.2.6 (LICENSE-MIT), cargo:cargo-platform@0.1.9 (LICENSE-MIT), cargo:cargo_metadata@0.19.2 (LICENSE-MIT), cargo:displaydoc@0.2.7 (LICENSE-MIT), cargo:dtoa@1.0.11 (LICENSE-MIT), cargo:dyn-clone@1.0.20 (LICENSE-MIT), cargo:erased-serde@0.4.10 (LICENSE-MIT), cargo:fastrand@2.5.0 (LICENSE-MIT), cargo:itoa@1.0.18 (LICENSE-MIT), cargo:num_enum@0.7.6 (LICENSE-MIT), cargo:num_enum_derive@0.7.6 (LICENSE-MIT), cargo:once_cell@1.21.4 (LICENSE-MIT), cargo:pin-project-lite@0.2.19 (LICENSE-MIT), cargo:portable-atomic-util@0.2.8 (LICENSE-MIT), cargo:portable-atomic@1.15.0 (LICENSE-MIT), cargo:proc-macro-crate@1.3.1 (LICENSE-MIT), cargo:proc-macro-crate@2.0.2 (LICENSE-MIT), cargo:proc-macro-crate@3.5.0 (LICENSE-MIT), cargo:proc-macro2@1.0.107 (LICENSE-MIT), cargo:quote@1.0.47 (LICENSE-MIT), cargo:ref-cast-impl@1.0.27 (LICENSE-MIT), cargo:ref-cast@1.0.27 (LICENSE-MIT), cargo:rustc-hash@2.1.3 (LICENSE-MIT), cargo:rustversion@1.0.23 (LICENSE-MIT), cargo:semver@1.0.28 (LICENSE-MIT), cargo:serde-untagged@0.1.9 (LICENSE-MIT), cargo:serde@1.0.230 (LICENSE-MIT), cargo:serde_core@1.0.230 (LICENSE-MIT), cargo:serde_derive@1.0.230 (LICENSE-MIT), cargo:serde_derive_internals@0.29.1 (LICENSE-MIT), cargo:serde_json@1.0.157 (LICENSE-MIT), cargo:serde_repr@0.1.21 (LICENSE-MIT), cargo:servo_arc@0.4.3 (LICENSE-MIT), cargo:syn@1.0.109 (LICENSE-MIT), cargo:syn@2.0.119 (LICENSE-MIT), cargo:syn@3.0.9 (LICENSE-MIT), cargo:thiserror-impl@1.0.69 (LICENSE-MIT), cargo:thiserror-impl@2.0.21 (LICENSE-MIT), cargo:thiserror@1.0.69 (LICENSE-MIT), cargo:thiserror@2.0.21 (LICENSE-MIT), cargo:typeid@1.0.3 (LICENSE-MIT), cargo:unicode-ident@1.0.27 (LICENSE-MIT), cargo:wasi@0.11.1+wasi-snapshot-preview1 (LICENSE-MIT), cargo:wasip2@1.0.4+wasi-0.2.12 (LICENSE-MIT), cargo:wasm-streams@0.5.0 (LICENSE-MIT), cargo:wit-bindgen@0.57.1 (LICENSE-MIT), cargo:x11-dl@2.21.0 (LICENSE-MIT), cargo:x11@2.21.0 (LICENSE-MIT), cargo:zmij@1.0.23 (LICENSE-MIT)
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -6743,7 +6566,7 @@ DEALINGS IN THE SOFTWARE.
 --------------------------------------------------------------------------------
 
 Notice 50
-Used by: bundled:code-buster/cargo:linux-raw-sys@0.12.1 (LICENSE-Apache-2.0_WITH_LLVM-exception), bundled:code-buster/cargo:rustix@1.1.6 (LICENSE-Apache-2.0_WITH_LLVM-exception), cargo:linux-raw-sys@0.12.1 (LICENSE-Apache-2.0_WITH_LLVM-exception), cargo:rustix@1.1.6 (LICENSE-Apache-2.0_WITH_LLVM-exception), cargo:wasi@0.11.1+wasi-snapshot-preview1 (LICENSE-Apache-2.0_WITH_LLVM-exception), cargo:wasip2@1.0.4+wasi-0.2.12 (LICENSE-Apache-2.0_WITH_LLVM-exception), cargo:wit-bindgen@0.57.1 (LICENSE-Apache-2.0_WITH_LLVM-exception)
+Used by: bundled:code-buster/cargo:linux-raw-sys@0.12.1 (LICENSE-Apache-2.0_WITH_LLVM-exception), bundled:code-buster/cargo:rustix@1.1.6 (LICENSE-Apache-2.0_WITH_LLVM-exception), cargo:wasi@0.11.1+wasi-snapshot-preview1 (LICENSE-Apache-2.0_WITH_LLVM-exception), cargo:wasip2@1.0.4+wasi-0.2.12 (LICENSE-Apache-2.0_WITH_LLVM-exception), cargo:wit-bindgen@0.57.1 (LICENSE-Apache-2.0_WITH_LLVM-exception)
 
 Apache License
                            Version 2.0, January 2004
@@ -7237,7 +7060,7 @@ DEALINGS IN THE SOFTWARE.
 --------------------------------------------------------------------------------
 
 Notice 54
-Used by: bundled:code-buster/cargo:num-conv@0.2.2 (LICENSE-Apache), bundled:code-buster/cargo:pin-project-lite@0.2.19 (LICENSE-APACHE), bundled:code-buster/cargo:portable-atomic@1.15.0 (LICENSE-APACHE), bundled:code-buster/cargo:simdutf8@0.1.5 (LICENSE-Apache), bundled:code-buster/cargo:time-core@0.1.8 (LICENSE-Apache), bundled:code-buster/cargo:time-macros@0.2.27 (LICENSE-Apache), bundled:code-buster/cargo:time@0.3.47 (LICENSE-Apache), cargo:fdeflate@0.3.7 (LICENSE-APACHE), cargo:field-offset@0.3.6 (LICENSE-APACHE), cargo:miniz_oxide@0.8.9 (LICENSE-APACHE.md), cargo:miniz_oxide@0.9.1 (LICENSE-APACHE.md), cargo:num-conv@0.2.2 (LICENSE-Apache), cargo:pin-project-lite@0.2.17 (LICENSE-APACHE), cargo:portable-atomic-util@0.2.8 (LICENSE-APACHE), cargo:portable-atomic@1.15.0 (LICENSE-APACHE), cargo:raw-window-handle@0.6.2 (LICENSE-APACHE.md), cargo:sync_wrapper@1.0.2 (LICENSE), cargo:tauri-codegen@2.7.3 (LICENSE-APACHE-2.0), cargo:tauri-macros@2.7.3 (LICENSE-APACHE-2.0), cargo:tauri-runtime-wry@2.12.2 (LICENSE-APACHE-2.0), cargo:tauri-runtime@2.12.2 (LICENSE-APACHE-2.0), cargo:tauri-utils@2.10.2 (LICENSE-APACHE-2.0), cargo:tauri@2.12.4 (LICENSE-APACHE-2.0), cargo:time-core@0.1.9 (LICENSE-Apache), cargo:time-macros@0.2.32 (LICENSE-Apache), cargo:time@0.3.55 (LICENSE-Apache), npm:@tauri-apps/api@2.12.4 (LICENSE-APACHE-2.0)
+Used by: bundled:code-buster/cargo:num-conv@0.2.2 (LICENSE-Apache), bundled:code-buster/cargo:pin-project-lite@0.2.19 (LICENSE-APACHE), bundled:code-buster/cargo:portable-atomic@1.15.0 (LICENSE-APACHE), bundled:code-buster/cargo:simdutf8@0.1.5 (LICENSE-Apache), bundled:code-buster/cargo:time-core@0.1.8 (LICENSE-Apache), bundled:code-buster/cargo:time-macros@0.2.27 (LICENSE-Apache), bundled:code-buster/cargo:time@0.3.47 (LICENSE-Apache), cargo:fdeflate@0.3.7 (LICENSE-APACHE), cargo:field-offset@0.3.6 (LICENSE-APACHE), cargo:miniz_oxide@0.8.9 (LICENSE-APACHE.md), cargo:miniz_oxide@0.9.1 (LICENSE-APACHE.md), cargo:num-conv@0.2.2 (LICENSE-Apache), cargo:pin-project-lite@0.2.19 (LICENSE-APACHE), cargo:portable-atomic-util@0.2.8 (LICENSE-APACHE), cargo:portable-atomic@1.15.0 (LICENSE-APACHE), cargo:raw-window-handle@0.6.2 (LICENSE-APACHE.md), cargo:sync_wrapper@1.0.2 (LICENSE), cargo:tauri-codegen@2.7.3 (LICENSE-APACHE-2.0), cargo:tauri-macros@2.7.3 (LICENSE-APACHE-2.0), cargo:tauri-runtime-wry@2.12.2 (LICENSE-APACHE-2.0), cargo:tauri-runtime@2.12.2 (LICENSE-APACHE-2.0), cargo:tauri-utils@2.10.2 (LICENSE-APACHE-2.0), cargo:tauri@2.12.4 (LICENSE-APACHE-2.0), cargo:time-core@0.1.9 (LICENSE-Apache), cargo:time-macros@0.2.32 (LICENSE-Apache), cargo:time@0.3.55 (LICENSE-Apache), npm:@tauri-apps/api@2.12.4 (LICENSE-APACHE-2.0)
 
 Apache License
                            Version 2.0, January 2004
@@ -8222,7 +8045,7 @@ SOFTWARE.
 --------------------------------------------------------------------------------
 
 Notice 71
-Used by: bundled:code-buster/cargo:tempfile@3.27.0 (LICENSE-MIT), cargo:tempfile@3.27.0 (LICENSE-MIT)
+Used by: bundled:code-buster/cargo:tempfile@3.27.0 (LICENSE-MIT)
 
 Copyright (c) 2015 Steven Allen
 
@@ -8954,7 +8777,7 @@ SOFTWARE.
 --------------------------------------------------------------------------------
 
 Notice 85
-Used by: bundled:code-buster/cargo:windows-link@0.2.1 (license-apache-2.0), bundled:code-buster/cargo:windows-sys@0.48.0 (license-apache-2.0), bundled:code-buster/cargo:windows-sys@0.59.0 (license-apache-2.0), bundled:code-buster/cargo:windows-sys@0.61.2 (license-apache-2.0), bundled:code-buster/cargo:windows-targets@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows-targets@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_aarch64_gnullvm@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_aarch64_gnullvm@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_aarch64_msvc@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_aarch64_msvc@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_gnu@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_gnu@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_gnullvm@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_msvc@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_msvc@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_gnu@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_gnu@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_gnullvm@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_gnullvm@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_msvc@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_msvc@0.52.6 (license-apache-2.0), cargo:windows-collections@0.2.0 (license-apache-2.0), cargo:windows-collections@0.3.2 (license-apache-2.0), cargo:windows-core@0.61.2 (license-apache-2.0), cargo:windows-core@0.62.2 (license-apache-2.0), cargo:windows-future@0.2.1 (license-apache-2.0), cargo:windows-future@0.3.2 (license-apache-2.0), cargo:windows-implement@0.60.2 (license-apache-2.0), cargo:windows-interface@0.59.3 (license-apache-2.0), cargo:windows-link@0.1.3 (license-apache-2.0), cargo:windows-link@0.2.1 (license-apache-2.0), cargo:windows-numerics@0.2.0 (license-apache-2.0), cargo:windows-numerics@0.3.1 (license-apache-2.0), cargo:windows-result@0.3.4 (license-apache-2.0), cargo:windows-result@0.4.1 (license-apache-2.0), cargo:windows-strings@0.4.2 (license-apache-2.0), cargo:windows-strings@0.5.1 (license-apache-2.0), cargo:windows-sys@0.45.0 (license-apache-2.0), cargo:windows-sys@0.60.2 (license-apache-2.0), cargo:windows-sys@0.61.2 (license-apache-2.0), cargo:windows-targets@0.42.2 (license-apache-2.0), cargo:windows-targets@0.53.5 (license-apache-2.0), cargo:windows-threading@0.1.0 (license-apache-2.0), cargo:windows-threading@0.2.1 (license-apache-2.0), cargo:windows-version@0.1.7 (license-apache-2.0), cargo:windows@0.61.3 (license-apache-2.0), cargo:windows@0.62.2 (license-apache-2.0), cargo:windows_aarch64_gnullvm@0.42.2 (license-apache-2.0), cargo:windows_aarch64_gnullvm@0.53.1 (license-apache-2.0), cargo:windows_aarch64_msvc@0.42.2 (license-apache-2.0), cargo:windows_aarch64_msvc@0.53.1 (license-apache-2.0), cargo:windows_i686_gnu@0.42.2 (license-apache-2.0), cargo:windows_i686_gnu@0.53.1 (license-apache-2.0), cargo:windows_i686_gnullvm@0.53.1 (license-apache-2.0), cargo:windows_i686_msvc@0.42.2 (license-apache-2.0), cargo:windows_i686_msvc@0.53.1 (license-apache-2.0), cargo:windows_x86_64_gnu@0.42.2 (license-apache-2.0), cargo:windows_x86_64_gnu@0.53.1 (license-apache-2.0), cargo:windows_x86_64_gnullvm@0.42.2 (license-apache-2.0), cargo:windows_x86_64_gnullvm@0.53.1 (license-apache-2.0), cargo:windows_x86_64_msvc@0.42.2 (license-apache-2.0), cargo:windows_x86_64_msvc@0.53.1 (license-apache-2.0)
+Used by: bundled:code-buster/cargo:windows-link@0.2.1 (license-apache-2.0), bundled:code-buster/cargo:windows-sys@0.48.0 (license-apache-2.0), bundled:code-buster/cargo:windows-sys@0.59.0 (license-apache-2.0), bundled:code-buster/cargo:windows-sys@0.61.2 (license-apache-2.0), bundled:code-buster/cargo:windows-targets@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows-targets@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_aarch64_gnullvm@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_aarch64_gnullvm@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_aarch64_msvc@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_aarch64_msvc@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_gnu@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_gnu@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_gnullvm@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_msvc@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_i686_msvc@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_gnu@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_gnu@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_gnullvm@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_gnullvm@0.52.6 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_msvc@0.48.5 (license-apache-2.0), bundled:code-buster/cargo:windows_x86_64_msvc@0.52.6 (license-apache-2.0), cargo:windows-collections@0.3.2 (license-apache-2.0), cargo:windows-core@0.62.2 (license-apache-2.0), cargo:windows-future@0.3.2 (license-apache-2.0), cargo:windows-implement@0.60.2 (license-apache-2.0), cargo:windows-interface@0.59.3 (license-apache-2.0), cargo:windows-link@0.2.1 (license-apache-2.0), cargo:windows-numerics@0.3.1 (license-apache-2.0), cargo:windows-result@0.4.1 (license-apache-2.0), cargo:windows-strings@0.5.1 (license-apache-2.0), cargo:windows-sys@0.45.0 (license-apache-2.0), cargo:windows-sys@0.60.2 (license-apache-2.0), cargo:windows-sys@0.61.2 (license-apache-2.0), cargo:windows-targets@0.42.2 (license-apache-2.0), cargo:windows-targets@0.53.5 (license-apache-2.0), cargo:windows-threading@0.2.1 (license-apache-2.0), cargo:windows-version@0.1.7 (license-apache-2.0), cargo:windows@0.62.2 (license-apache-2.0), cargo:windows_aarch64_gnullvm@0.42.2 (license-apache-2.0), cargo:windows_aarch64_gnullvm@0.53.1 (license-apache-2.0), cargo:windows_aarch64_msvc@0.42.2 (license-apache-2.0), cargo:windows_aarch64_msvc@0.53.1 (license-apache-2.0), cargo:windows_i686_gnu@0.42.2 (license-apache-2.0), cargo:windows_i686_gnu@0.53.1 (license-apache-2.0), cargo:windows_i686_gnullvm@0.53.1 (license-apache-2.0), cargo:windows_i686_msvc@0.42.2 (license-apache-2.0), cargo:windows_i686_msvc@0.53.1 (license-apache-2.0), cargo:windows_x86_64_gnu@0.42.2 (license-apache-2.0), cargo:windows_x86_64_gnu@0.53.1 (license-apache-2.0), cargo:windows_x86_64_gnullvm@0.42.2 (license-apache-2.0), cargo:windows_x86_64_gnullvm@0.53.1 (license-apache-2.0), cargo:windows_x86_64_msvc@0.42.2 (license-apache-2.0), cargo:windows_x86_64_msvc@0.53.1 (license-apache-2.0)
 
 Apache License
                            Version 2.0, January 2004
@@ -9161,7 +8984,7 @@ Apache License
 --------------------------------------------------------------------------------
 
 Notice 86
-Used by: bundled:code-buster/cargo:windows-link@0.2.1 (license-mit), bundled:code-buster/cargo:windows-sys@0.48.0 (license-mit), bundled:code-buster/cargo:windows-sys@0.59.0 (license-mit), bundled:code-buster/cargo:windows-sys@0.61.2 (license-mit), bundled:code-buster/cargo:windows-targets@0.48.5 (license-mit), bundled:code-buster/cargo:windows-targets@0.52.6 (license-mit), bundled:code-buster/cargo:windows_aarch64_gnullvm@0.48.5 (license-mit), bundled:code-buster/cargo:windows_aarch64_gnullvm@0.52.6 (license-mit), bundled:code-buster/cargo:windows_aarch64_msvc@0.48.5 (license-mit), bundled:code-buster/cargo:windows_aarch64_msvc@0.52.6 (license-mit), bundled:code-buster/cargo:windows_i686_gnu@0.48.5 (license-mit), bundled:code-buster/cargo:windows_i686_gnu@0.52.6 (license-mit), bundled:code-buster/cargo:windows_i686_gnullvm@0.52.6 (license-mit), bundled:code-buster/cargo:windows_i686_msvc@0.48.5 (license-mit), bundled:code-buster/cargo:windows_i686_msvc@0.52.6 (license-mit), bundled:code-buster/cargo:windows_x86_64_gnu@0.48.5 (license-mit), bundled:code-buster/cargo:windows_x86_64_gnu@0.52.6 (license-mit), bundled:code-buster/cargo:windows_x86_64_gnullvm@0.48.5 (license-mit), bundled:code-buster/cargo:windows_x86_64_gnullvm@0.52.6 (license-mit), bundled:code-buster/cargo:windows_x86_64_msvc@0.48.5 (license-mit), bundled:code-buster/cargo:windows_x86_64_msvc@0.52.6 (license-mit), cargo:windows-collections@0.2.0 (license-mit), cargo:windows-collections@0.3.2 (license-mit), cargo:windows-core@0.61.2 (license-mit), cargo:windows-core@0.62.2 (license-mit), cargo:windows-future@0.2.1 (license-mit), cargo:windows-future@0.3.2 (license-mit), cargo:windows-implement@0.60.2 (license-mit), cargo:windows-interface@0.59.3 (license-mit), cargo:windows-link@0.1.3 (license-mit), cargo:windows-link@0.2.1 (license-mit), cargo:windows-numerics@0.2.0 (license-mit), cargo:windows-numerics@0.3.1 (license-mit), cargo:windows-result@0.3.4 (license-mit), cargo:windows-result@0.4.1 (license-mit), cargo:windows-strings@0.4.2 (license-mit), cargo:windows-strings@0.5.1 (license-mit), cargo:windows-sys@0.45.0 (license-mit), cargo:windows-sys@0.60.2 (license-mit), cargo:windows-sys@0.61.2 (license-mit), cargo:windows-targets@0.42.2 (license-mit), cargo:windows-targets@0.53.5 (license-mit), cargo:windows-threading@0.1.0 (license-mit), cargo:windows-threading@0.2.1 (license-mit), cargo:windows-version@0.1.7 (license-mit), cargo:windows@0.61.3 (license-mit), cargo:windows@0.62.2 (license-mit), cargo:windows_aarch64_gnullvm@0.42.2 (license-mit), cargo:windows_aarch64_gnullvm@0.53.1 (license-mit), cargo:windows_aarch64_msvc@0.42.2 (license-mit), cargo:windows_aarch64_msvc@0.53.1 (license-mit), cargo:windows_i686_gnu@0.42.2 (license-mit), cargo:windows_i686_gnu@0.53.1 (license-mit), cargo:windows_i686_gnullvm@0.53.1 (license-mit), cargo:windows_i686_msvc@0.42.2 (license-mit), cargo:windows_i686_msvc@0.53.1 (license-mit), cargo:windows_x86_64_gnu@0.42.2 (license-mit), cargo:windows_x86_64_gnu@0.53.1 (license-mit), cargo:windows_x86_64_gnullvm@0.42.2 (license-mit), cargo:windows_x86_64_gnullvm@0.53.1 (license-mit), cargo:windows_x86_64_msvc@0.42.2 (license-mit), cargo:windows_x86_64_msvc@0.53.1 (license-mit), npm:@types/earcut@3.0.0 (LICENSE)
+Used by: bundled:code-buster/cargo:windows-link@0.2.1 (license-mit), bundled:code-buster/cargo:windows-sys@0.48.0 (license-mit), bundled:code-buster/cargo:windows-sys@0.59.0 (license-mit), bundled:code-buster/cargo:windows-sys@0.61.2 (license-mit), bundled:code-buster/cargo:windows-targets@0.48.5 (license-mit), bundled:code-buster/cargo:windows-targets@0.52.6 (license-mit), bundled:code-buster/cargo:windows_aarch64_gnullvm@0.48.5 (license-mit), bundled:code-buster/cargo:windows_aarch64_gnullvm@0.52.6 (license-mit), bundled:code-buster/cargo:windows_aarch64_msvc@0.48.5 (license-mit), bundled:code-buster/cargo:windows_aarch64_msvc@0.52.6 (license-mit), bundled:code-buster/cargo:windows_i686_gnu@0.48.5 (license-mit), bundled:code-buster/cargo:windows_i686_gnu@0.52.6 (license-mit), bundled:code-buster/cargo:windows_i686_gnullvm@0.52.6 (license-mit), bundled:code-buster/cargo:windows_i686_msvc@0.48.5 (license-mit), bundled:code-buster/cargo:windows_i686_msvc@0.52.6 (license-mit), bundled:code-buster/cargo:windows_x86_64_gnu@0.48.5 (license-mit), bundled:code-buster/cargo:windows_x86_64_gnu@0.52.6 (license-mit), bundled:code-buster/cargo:windows_x86_64_gnullvm@0.48.5 (license-mit), bundled:code-buster/cargo:windows_x86_64_gnullvm@0.52.6 (license-mit), bundled:code-buster/cargo:windows_x86_64_msvc@0.48.5 (license-mit), bundled:code-buster/cargo:windows_x86_64_msvc@0.52.6 (license-mit), cargo:windows-collections@0.3.2 (license-mit), cargo:windows-core@0.62.2 (license-mit), cargo:windows-future@0.3.2 (license-mit), cargo:windows-implement@0.60.2 (license-mit), cargo:windows-interface@0.59.3 (license-mit), cargo:windows-link@0.2.1 (license-mit), cargo:windows-numerics@0.3.1 (license-mit), cargo:windows-result@0.4.1 (license-mit), cargo:windows-strings@0.5.1 (license-mit), cargo:windows-sys@0.45.0 (license-mit), cargo:windows-sys@0.60.2 (license-mit), cargo:windows-sys@0.61.2 (license-mit), cargo:windows-targets@0.42.2 (license-mit), cargo:windows-targets@0.53.5 (license-mit), cargo:windows-threading@0.2.1 (license-mit), cargo:windows-version@0.1.7 (license-mit), cargo:windows@0.62.2 (license-mit), cargo:windows_aarch64_gnullvm@0.42.2 (license-mit), cargo:windows_aarch64_gnullvm@0.53.1 (license-mit), cargo:windows_aarch64_msvc@0.42.2 (license-mit), cargo:windows_aarch64_msvc@0.53.1 (license-mit), cargo:windows_i686_gnu@0.42.2 (license-mit), cargo:windows_i686_gnu@0.53.1 (license-mit), cargo:windows_i686_gnullvm@0.53.1 (license-mit), cargo:windows_i686_msvc@0.42.2 (license-mit), cargo:windows_i686_msvc@0.53.1 (license-mit), cargo:windows_x86_64_gnu@0.42.2 (license-mit), cargo:windows_x86_64_gnu@0.53.1 (license-mit), cargo:windows_x86_64_gnullvm@0.42.2 (license-mit), cargo:windows_x86_64_gnullvm@0.53.1 (license-mit), cargo:windows_x86_64_msvc@0.42.2 (license-mit), cargo:windows_x86_64_msvc@0.53.1 (license-mit), npm:@types/earcut@3.0.0 (LICENSE)
 
 MIT License
 
@@ -9188,7 +9011,7 @@ MIT License
 --------------------------------------------------------------------------------
 
 Notice 87
-Used by: bundled:code-buster/cargo:winnow@0.7.15 (LICENSE-MIT), bundled:code-buster/cargo:winnow@1.0.4 (LICENSE-MIT), cargo:winnow@0.5.40 (LICENSE-MIT), cargo:winnow@0.7.15 (LICENSE-MIT), cargo:winnow@1.0.4 (LICENSE-MIT)
+Used by: bundled:code-buster/cargo:winnow@0.7.15 (LICENSE-MIT), bundled:code-buster/cargo:winnow@1.0.4 (LICENSE-MIT), cargo:winnow@0.5.40 (LICENSE-MIT), cargo:winnow@1.0.4 (LICENSE-MIT)
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -9320,229 +9143,6 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 --------------------------------------------------------------------------------
 
 Notice 93
-Used by: cargo:async-broadcast@0.7.2 (LICENSE-APACHE)
-
-Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
-
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-
-   1. Definitions.
-
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
-
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
-
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
-
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License.
-
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
-
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
-
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
-
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
-
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
-
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
-
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
-
-   3. Grant of Patent License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      (except as stated in this section) patent license to make, have made,
-      use, offer to sell, sell, import, and otherwise transfer the Work,
-      where such license applies only to those patent claims licensable
-      by such Contributor that are necessarily infringed by their
-      Contribution(s) alone or by combination of their Contribution(s)
-      with the Work to which such Contribution(s) was submitted. If You
-      institute patent litigation against any entity (including a
-      cross-claim or counterclaim in a lawsuit) alleging that the Work
-      or a Contribution incorporated within the Work constitutes direct
-      or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate
-      as of the date such litigation is filed.
-
-   4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
-
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License; and
-
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
-
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
-
-      (d) If the Work includes a "NOTICE" text file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE text file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
-
-      You may add Your own copyright statement to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
-
-   5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
-
-   6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
-
-   7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
-
-   8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
-
-   9. Accepting Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
-
-   END OF TERMS AND CONDITIONS
-
-   Copyright 2020 Yoshua Wuyts
-
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
-
-       http://www.apache.org/licenses/LICENSE-2.0
-
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
-
---------------------------------------------------------------------------------
-
-Notice 94
-Used by: cargo:async-broadcast@0.7.2 (LICENSE-MIT)
-
-The MIT License (MIT)
-
-Copyright (c) 2020 Yoshua Wuyts
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
---------------------------------------------------------------------------------
-
-Notice 95
 Used by: cargo:atk-sys@0.18.2 (LICENSE), cargo:atk@0.18.2 (LICENSE), cargo:cairo-rs@0.18.5 (LICENSE), cargo:cairo-sys-rs@0.18.2 (LICENSE), cargo:gdk-pixbuf-sys@0.18.0 (LICENSE), cargo:gdk-pixbuf@0.18.5 (LICENSE), cargo:gdk-sys@0.18.2 (LICENSE), cargo:gdk@0.18.2 (LICENSE), cargo:gdkwayland-sys@0.18.2 (LICENSE), cargo:gdkx11-sys@0.18.2 (LICENSE), cargo:gdkx11@0.18.2 (LICENSE), cargo:gio-sys@0.18.1 (LICENSE), cargo:gio@0.18.4 (LICENSE), cargo:glib-macros@0.18.5 (LICENSE), cargo:glib-sys@0.18.1 (LICENSE), cargo:glib@0.18.5 (LICENSE), cargo:gobject-sys@0.18.0 (LICENSE), cargo:gtk-sys@0.18.2 (LICENSE), cargo:gtk3-macros@0.18.2 (LICENSE), cargo:gtk@0.18.2 (LICENSE), cargo:pango-sys@0.18.0 (LICENSE), cargo:pango@0.18.3 (LICENSE), cargo:siphasher@1.0.4 (LICENSE-MIT)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -9565,8 +9165,8 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 96
-Used by: cargo:atomic-waker@1.1.2 (LICENSE-THIRD-PARTY), cargo:futures-lite@2.6.1 (LICENSE-THIRD-PARTY)
+Notice 94
+Used by: cargo:atomic-waker@1.1.2 (LICENSE-THIRD-PARTY)
 
 ===============================================================================
 
@@ -9616,7 +9216,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 97
+Notice 95
 Used by: cargo:base64@0.21.7 (LICENSE-MIT), cargo:base64@0.22.1 (LICENSE-MIT)
 
 The MIT License (MIT)
@@ -9643,7 +9243,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 98
+Notice 96
 Used by: cargo:base64@0.23.1 (LICENSE-MIT)
 
 The MIT License (MIT)
@@ -9670,7 +9270,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 99
+Notice 97
 Used by: cargo:bit-set@0.8.0 (LICENSE-MIT), cargo:bit-vec@0.8.0 (LICENSE-MIT)
 
 Copyright (c) 2023 The Rust Project Developers
@@ -9701,7 +9301,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 100
+Notice 98
 Used by: cargo:brotli@9.0.0 (LICENSE.MIT)
 
 Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
@@ -9726,7 +9326,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 101
+Notice 99
 Used by: cargo:bs58@0.5.1 (LICENSE-MIT)
 
 MIT License
@@ -9752,7 +9352,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 102
+Notice 100
 Used by: cargo:bytemuck@1.25.2 (LICENSE-APACHE)
 
 Apache License
@@ -9819,7 +9419,7 @@ limitations under the License.
 
 --------------------------------------------------------------------------------
 
-Notice 103
+Notice 101
 Used by: cargo:bytemuck@1.25.2 (LICENSE-MIT)
 
 MIT License
@@ -9834,7 +9434,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 --------------------------------------------------------------------------------
 
-Notice 104
+Notice 102
 Used by: cargo:bytemuck@1.25.2 (LICENSE-ZLIB), cargo:tinyvec@1.13.3 (LICENSE-ZLIB.md)
 
 Copyright (c) 2019 Daniel "Lokathor" Gee.
@@ -9851,7 +9451,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 --------------------------------------------------------------------------------
 
-Notice 105
+Notice 103
 Used by: cargo:bytes@1.12.1 (LICENSE)
 
 Copyright (c) 2018 Carl Lerche
@@ -9882,7 +9482,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 106
+Notice 104
 Used by: cargo:cfb@0.14.0 (LICENSE)
 
 MIT License
@@ -9909,7 +9509,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 107
+Notice 105
 Used by: cargo:chrono@0.4.45 (LICENSE.txt)
 
 Rust-chrono is dual-licensed under The MIT License [1] and
@@ -10154,7 +9754,7 @@ limitations under the License.
 
 --------------------------------------------------------------------------------
 
-Notice 108
+Notice 106
 Used by: cargo:combine@4.6.9 (LICENSE)
 
 The MIT License (MIT)
@@ -10181,7 +9781,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 109
+Notice 107
 Used by: cargo:cookie@0.18.4 (LICENSE-APACHE)
 
 Apache License
@@ -10389,7 +9989,7 @@ limitations under the License.
 
 --------------------------------------------------------------------------------
 
-Notice 110
+Notice 108
 Used by: cargo:cookie@0.18.4 (LICENSE-MIT)
 
 Copyright (c) 2017 Sergio Benitez
@@ -10421,7 +10021,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 111
+Notice 109
 Used by: cargo:core-foundation-sys@0.8.7 (LICENSE-MIT), cargo:core-foundation@0.10.1 (LICENSE-MIT), cargo:core-graphics-types@0.2.0 (LICENSE-MIT), cargo:core-graphics@0.25.0 (LICENSE-MIT), cargo:string_cache@0.9.0 (LICENSE-MIT)
 
 Copyright (c) 2012-2013 Mozilla Foundation
@@ -10452,7 +10052,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 112
+Notice 110
 Used by: cargo:crc32fast@1.5.2 (LICENSE-MIT)
 
 MIT License
@@ -10479,7 +10079,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 113
+Notice 111
 Used by: cargo:ctor@1.0.13 (LICENSE-MIT), cargo:tinyvec@1.13.3 (LICENSE-MIT.md)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -10490,7 +10090,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 --------------------------------------------------------------------------------
 
-Notice 114
+Notice 112
 Used by: cargo:darling@0.24.1 (LICENSE), cargo:darling_core@0.24.1 (LICENSE), cargo:darling_macro@0.24.1 (LICENSE)
 
 MIT License
@@ -10517,7 +10117,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 115
+Notice 113
 Used by: cargo:dbus@0.9.12 (LICENSE-APACHE), cargo:libdbus-sys@0.2.7 (LICENSE-APACHE)
 
 Apache License
@@ -10724,7 +10324,7 @@ Apache License
 
 --------------------------------------------------------------------------------
 
-Notice 116
+Notice 114
 Used by: cargo:dbus@0.9.12 (LICENSE-MIT), cargo:libdbus-sys@0.2.7 (LICENSE-MIT)
 
 Copyright (c) 2014-2018 David Henningsson <diwic@ubuntu.com> and other contributors
@@ -10749,7 +10349,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 117
+Notice 115
 Used by: cargo:defmt-macros@1.2.0 (LICENSE-MIT), cargo:defmt-parser@1.1.0 (LICENSE-MIT), cargo:defmt@1.2.0 (LICENSE-MIT)
 
 Copyright (c) Ferrous Systems
@@ -10780,7 +10380,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 118
+Notice 116
 Used by: cargo:derive_more-impl@2.1.1 (LICENSE), cargo:derive_more@2.1.1 (LICENSE)
 
 The MIT License (MIT)
@@ -10807,7 +10407,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 119
+Notice 117
 Used by: cargo:dirs-sys@0.5.0 (LICENSE-APACHE), cargo:dirs@7.0.0 (LICENSE-APACHE)
 
 Apache License
@@ -10987,7 +10587,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
 --------------------------------------------------------------------------------
 
-Notice 120
+Notice 118
 Used by: cargo:dirs-sys@0.5.0 (LICENSE-MIT), cargo:dirs@7.0.0 (LICENSE-MIT)
 
 Copyright (c) 2018-2019 dirs-rs contributors
@@ -11012,7 +10612,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 121
+Notice 119
 Used by: cargo:dom_query@0.28.0 (LICENSE)
 
 MIT License
@@ -11045,7 +10645,7 @@ developed by Chen Jiaju, licensed under the MIT License and the Apache License 2
 
 --------------------------------------------------------------------------------
 
-Notice 122
+Notice 120
 Used by: cargo:dpi@0.1.2 (LICENSE-LIBM-MIT)
 
 rust-lang/libm as a whole is available for use under the MIT license:
@@ -11102,7 +10702,7 @@ have been licensed under extremely permissive terms.
 
 --------------------------------------------------------------------------------
 
-Notice 123
+Notice 121
 Used by: cargo:dtoa-short@0.3.5 (LICENSE)
 
 Mozilla Public License Version 2.0
@@ -11481,7 +11081,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 --------------------------------------------------------------------------------
 
-Notice 124
+Notice 122
 Used by: cargo:dunce@1.0.5 (LICENSE)
 
 Creative Commons Legal Code
@@ -11608,7 +11208,7 @@ express Statement of Purpose.
 
 --------------------------------------------------------------------------------
 
-Notice 125
+Notice 123
 Used by: cargo:embed_plist@1.2.2 (LICENSE-MIT)
 
 MIT License
@@ -11635,217 +11235,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 126
-Used by: cargo:enumflags2@0.7.12 (LICENSE-APACHE)
-
-Apache License
-
-Version 2.0, January 2004
-
-http://www.apache.org/licenses/
-
-TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-
-1. Definitions.
-
-"License" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.
-
-"Licensor" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.
-
-"Legal Entity" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, "control" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.
-
-"You" (or "Your") shall mean an individual or Legal Entity exercising permissions granted by this License.
-
-"Source" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.
-
-"Object" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.
-
-"Work" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).
-
-"Derivative Works" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.
-
-"Contribution" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, "submitted" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as "Not a Contribution."
-
-"Contributor" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.
-
-2. Grant of Copyright License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.
-
-3. Grant of Patent License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.
-
-4. Redistribution. You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:
-
-You must give any other recipients of the Work or Derivative Works a copy of this License; and
-You must cause any modified files to carry prominent notices stating that You changed the files; and
-You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and
-If the Work includes a "NOTICE" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License. 
-
-You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.
-5. Submission of Contributions. Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.
-
-6. Trademarks. This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.
-
-7. Disclaimer of Warranty. Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.
-
-8. Limitation of Liability. In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.
-
-9. Accepting Warranty or Additional Liability. While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.
-
-END OF TERMS AND CONDITIONS
-
-
-Copyright 2017-2023 Maik Klein, Maja Kądziołka
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-
---------------------------------------------------------------------------------
-
-Notice 127
-Used by: cargo:enumflags2@0.7.12 (LICENSE-MIT)
-
-Copyright (c) 2017-2023 Maik Klein, Maja Kądziołka
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
---------------------------------------------------------------------------------
-
-Notice 128
-Used by: cargo:enumflags2_derive@0.7.12 (LICENSE-APACHE)
-
-Apache License
-
-Version 2.0, January 2004
-
-http://www.apache.org/licenses/
-
-TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-
-1. Definitions.
-
-"License" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.
-
-"Licensor" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.
-
-"Legal Entity" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, "control" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.
-
-"You" (or "Your") shall mean an individual or Legal Entity exercising permissions granted by this License.
-
-"Source" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.
-
-"Object" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.
-
-"Work" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).
-
-"Derivative Works" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.
-
-"Contribution" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, "submitted" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as "Not a Contribution."
-
-"Contributor" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.
-
-2. Grant of Copyright License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.
-
-3. Grant of Patent License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.
-
-4. Redistribution. You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:
-
-You must give any other recipients of the Work or Derivative Works a copy of this License; and
-You must cause any modified files to carry prominent notices stating that You changed the files; and
-You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and
-If the Work includes a "NOTICE" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License. 
-
-You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.
-5. Submission of Contributions. Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.
-
-6. Trademarks. This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.
-
-7. Disclaimer of Warranty. Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.
-
-8. Limitation of Liability. In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.
-
-9. Accepting Warranty or Additional Liability. While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.
-
-END OF TERMS AND CONDITIONS
-
-
-Copyright [2017] [Maik Klein]
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-
---------------------------------------------------------------------------------
-
-Notice 129
-Used by: cargo:enumflags2_derive@0.7.12 (LICENSE-MIT)
-
-Copyright (c) 2017 Maik Klein
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
---------------------------------------------------------------------------------
-
-Notice 130
+Notice 124
 Used by: cargo:fdeflate@0.3.7 (LICENSE-MIT)
 
 MIT License
@@ -11876,7 +11266,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 131
+Notice 125
 Used by: cargo:field-offset@0.3.6 (LICENSE-MIT)
 
 MIT License
@@ -11903,7 +11293,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 132
+Notice 126
 Used by: cargo:flate2@1.1.10 (LICENSE-MIT)
 
 Copyright (c) 2014-2026 Alex Crichton
@@ -11934,7 +11324,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 133
+Notice 127
 Used by: cargo:fnv@1.0.7 (LICENSE-MIT)
 
 Copyright (c) 2017 Contributors
@@ -11965,7 +11355,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 134
+Notice 128
 Used by: cargo:foreign-types-macros@0.2.4 (LICENSE-MIT), cargo:foreign-types-shared@0.3.1 (LICENSE-MIT), cargo:foreign-types@0.5.0 (LICENSE-MIT)
 
 Copyright (c) 2017 The foreign-types Developers
@@ -11990,7 +11380,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 135
+Notice 129
 Used by: cargo:form_urlencoded@1.2.3 (LICENSE-MIT)
 
 Copyright (c) 2013-2016 The rust-url developers
@@ -12021,7 +11411,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 136
+Notice 130
 Used by: cargo:getrandom@0.3.4 (LICENSE-MIT)
 
 Copyright (c) 2018-2025 The rust-random Project Developers
@@ -12053,7 +11443,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 137
+Notice 131
 Used by: cargo:hex@0.4.3 (LICENSE-MIT)
 
 Copyright (c) 2013-2014 The Rust Project Developers.
@@ -12079,7 +11469,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 138
+Notice 132
 Used by: cargo:html5ever@0.39.0 (LICENSE-MIT), cargo:markup5ever@0.39.0 (LICENSE-MIT), cargo:web_atoms@0.2.6 (LICENSE-MIT)
 
 Copyright (c) 2014 The html5ever Project Developers
@@ -12110,7 +11500,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 139
+Notice 133
 Used by: cargo:http-body-util@0.1.5 (LICENSE), cargo:http-body@1.1.0 (LICENSE)
 
 Copyright (c) 2019-2026 Sean McArthur & Hyper Contributors
@@ -12141,7 +11531,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 140
+Notice 134
 Used by: cargo:http@1.5.0 (LICENSE-APACHE)
 
 Apache License
@@ -12348,7 +11738,7 @@ limitations under the License.
 
 --------------------------------------------------------------------------------
 
-Notice 141
+Notice 135
 Used by: cargo:http@1.5.0 (LICENSE-MIT)
 
 Copyright (c) 2017 http-rs authors
@@ -12379,7 +11769,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 142
+Notice 136
 Used by: cargo:httparse@1.10.1 (LICENSE-MIT)
 
 Copyright (c) 2015-2025 Sean McArthur
@@ -12404,7 +11794,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 143
+Notice 137
 Used by: cargo:hyper-util@0.1.21 (LICENSE)
 
 Copyright (c) 2023-2025 Sean McArthur
@@ -12429,7 +11819,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 144
+Notice 138
 Used by: cargo:hyper@1.12.0 (LICENSE)
 
 Copyright (c) 2014-2026 Sean McArthur
@@ -12454,7 +11844,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 145
+Notice 139
 Used by: cargo:iana-time-zone-haiku@0.1.2 (LICENSE-APACHE), cargo:iana-time-zone@0.1.65 (LICENSE-APACHE)
 
 Apache License
@@ -12661,7 +12051,7 @@ limitations under the License.
 
 --------------------------------------------------------------------------------
 
-Notice 146
+Notice 140
 Used by: cargo:iana-time-zone-haiku@0.1.2 (LICENSE-MIT), cargo:iana-time-zone@0.1.65 (LICENSE-MIT)
 
 Copyright (c) 2020 Andrew D. Straw
@@ -12692,7 +12082,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 147
+Notice 141
 Used by: cargo:ico@0.5.0 (LICENSE)
 
 MIT License
@@ -12719,7 +12109,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 148
+Notice 142
 Used by: cargo:icu_collections@2.3.0 (LICENSE), cargo:icu_locale_core@2.3.0 (LICENSE), cargo:icu_normalizer@2.3.0 (LICENSE), cargo:icu_normalizer_data@2.3.0 (LICENSE), cargo:icu_properties@2.3.0 (LICENSE), cargo:icu_properties_data@2.3.0 (LICENSE), cargo:icu_provider@2.3.1 (LICENSE), cargo:litemap@0.8.3 (LICENSE), cargo:potential_utf@0.1.6 (LICENSE), cargo:tinystr@0.8.4 (LICENSE), cargo:writeable@0.6.4 (LICENSE), cargo:yoke-derive@0.8.4 (LICENSE), cargo:yoke@0.8.3 (LICENSE), cargo:zerofrom-derive@0.1.8 (LICENSE), cargo:zerofrom@0.1.8 (LICENSE), cargo:zerotrie@0.2.5 (LICENSE), cargo:zerovec-derive@0.11.6 (LICENSE), cargo:zerovec@0.11.8 (LICENSE)
 
 UNICODE LICENSE V3
@@ -12771,7 +12161,7 @@ ICU 1.8.1 to ICU 57.1 © 1995-2016 International Business Machines Corporation a
 
 --------------------------------------------------------------------------------
 
-Notice 149
+Notice 143
 Used by: cargo:idna@1.1.0 (LICENSE-MIT), cargo:percent-encoding@2.3.2 (LICENSE-MIT), cargo:url@2.5.9 (LICENSE-MIT)
 
 Copyright (c) 2013-2025 The rust-url developers
@@ -12802,7 +12192,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 150
+Notice 144
 Used by: cargo:idna_adapter@1.2.2 (LICENSE-MIT)
 
 Copyright (c) The rust-url developers
@@ -12833,7 +12223,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 151
+Notice 145
 Used by: cargo:infer@0.22.0 (LICENSE)
 
 MIT License
@@ -12860,7 +12250,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 152
+Notice 146
 Used by: cargo:ipnet@2.12.2 (LICENSE-APACHE)
 
 Apache License
@@ -13067,7 +12457,7 @@ Apache License
 
 --------------------------------------------------------------------------------
 
-Notice 153
+Notice 147
 Used by: cargo:ipnet@2.12.2 (LICENSE-MIT)
 
 Copyright 2017 Juniper Networks, Inc.
@@ -13080,7 +12470,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 --------------------------------------------------------------------------------
 
-Notice 154
+Notice 148
 Used by: cargo:is-docker@0.2.0 (LICENSE), cargo:is-wsl@0.4.0 (LICENSE)
 
 MIT License
@@ -13107,7 +12497,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 155
+Notice 149
 Used by: cargo:javascriptcore-rs-sys@1.1.1 (LICENSE), cargo:soup3-sys@0.5.0 (LICENSE), cargo:soup3@0.5.0 (LICENSE)
 
 The MIT License (MIT)
@@ -13134,7 +12524,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 156
+Notice 150
 Used by: cargo:javascriptcore-rs@1.1.2 (LICENSE)
 
 The MIT License (MIT)
@@ -13162,7 +12552,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 157
+Notice 151
 Used by: cargo:jni-sys@0.3.1 (LICENSE-MIT), cargo:jni-sys@0.4.1 (LICENSE-MIT)
 
 Copyright (c) 2015 The rust-jni-sys Developers
@@ -13187,7 +12577,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 158
+Notice 152
 Used by: cargo:jni@0.21.1 (LICENSE-MIT)
 
 The MIT License (MIT)
@@ -13214,7 +12604,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 159
+Notice 153
 Used by: cargo:json-patch@4.2.0 (LICENSE-MIT)
 
 MIT License
@@ -13241,7 +12631,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 160
+Notice 154
 Used by: cargo:jsonptr@0.7.1 (LICENSE-APACHE)
 
 Apache License
@@ -13448,7 +12838,7 @@ limitations under the License.
 
 --------------------------------------------------------------------------------
 
-Notice 161
+Notice 155
 Used by: cargo:jsonptr@0.7.1 (LICENSE-MIT)
 
 MIT License
@@ -13475,7 +12865,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 162
+Notice 156
 Used by: cargo:keyboard-types@0.8.3 (LICENSE-MIT)
 
 Copyright (c) 2017 Pyfisch
@@ -13500,7 +12890,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 163
+Notice 157
 Used by: cargo:libappindicator@0.9.0 (LICENSE-MIT)
 
 MIT License
@@ -13528,7 +12918,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 164
+Notice 158
 Used by: cargo:libloading@0.7.4 (LICENSE)
 
 Copyright © 2015, Simonas Kazlauskas
@@ -13546,7 +12936,7 @@ THIS SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 165
+Notice 159
 Used by: cargo:libredox@0.1.25 (LICENSE)
 
 MIT License
@@ -13573,7 +12963,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 166
+Notice 160
 Used by: cargo:memoffset@0.9.1 (LICENSE)
 
 Copyright (c) 2017 Gilad Naaman
@@ -13598,7 +12988,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 167
+Notice 161
 Used by: cargo:mime@0.3.17 (LICENSE-MIT)
 
 Copyright (c) 2014 Sean McArthur
@@ -13623,7 +13013,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 168
+Notice 162
 Used by: cargo:miniz_oxide@0.8.9 (LICENSE), cargo:miniz_oxide@0.9.1 (LICENSE)
 
 MIT License
@@ -13654,7 +13044,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 169
+Notice 163
 Used by: cargo:miniz_oxide@0.8.9 (LICENSE-MIT.md), cargo:miniz_oxide@0.9.1 (LICENSE-MIT.md)
 
 MIT License
@@ -13684,7 +13074,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 170
+Notice 164
 Used by: cargo:miniz_oxide@0.8.9 (LICENSE-ZLIB.md), cargo:miniz_oxide@0.9.1 (LICENSE-ZLIB.md)
 
 Copyright 2013-2014 RAD Game Tools and Valve Software
@@ -13704,7 +13094,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 --------------------------------------------------------------------------------
 
-Notice 171
+Notice 165
 Used by: cargo:mio@1.2.4 (LICENSE)
 
 Copyright (c) 2014 Carl Lerche and other MIO contributors
@@ -13729,7 +13119,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 172
+Notice 166
 Used by: cargo:muda@0.20.0 (LICENSE-MIT), cargo:tray-icon@0.25.1 (LICENSE-MIT)
 
 MIT License
@@ -13756,7 +13146,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 173
+Notice 167
 Used by: cargo:muda@0.20.0 (LICENSE.spdx)
 
 SPDXVersion: SPDX-2.1
@@ -13781,7 +13171,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 --------------------------------------------------------------------------------
 
-Notice 174
+Notice 168
 Used by: cargo:num_enum@0.7.6 (LICENSE-BSD), cargo:num_enum_derive@0.7.6 (LICENSE-BSD)
 
 Copyright (c) 2018, Daniel Wagner-Hall
@@ -13814,7 +13204,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 --------------------------------------------------------------------------------
 
-Notice 175
+Notice 169
 Used by: cargo:open@5.4.4 (LICENSE.md)
 
 The MIT License (MIT)
@@ -13845,7 +13235,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 176
+Notice 170
 Used by: cargo:option-ext@0.2.0 (LICENSE.txt)
 
 Mozilla Public License Version 2.0
@@ -14224,7 +13614,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 --------------------------------------------------------------------------------
 
-Notice 177
+Notice 171
 Used by: cargo:os_pipe@1.2.3 (LICENSE), cargo:shared_child@1.1.2 (LICENSE)
 
 The MIT License (MIT)
@@ -14249,22 +13639,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 178
-Used by: cargo:parking@2.2.1 (LICENSE-THIRD-PARTY)
-
-===============================================================================
-
-Copyright 2014-2020 The Rust Project Developers
-
-Licensed under the Apache License, Version 2.0 <LICENSE-APACHE or
-http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
-<LICENSE-MIT or http://opensource.org/licenses/MIT>, at your
-option. All files in the project carrying such notice may not be
-copied, modified, or distributed except according to those terms.
-
---------------------------------------------------------------------------------
-
-Notice 179
+Notice 172
 Used by: cargo:phf@0.13.1 (LICENSE), cargo:phf_generator@0.13.1 (LICENSE), cargo:phf_macros@0.13.1 (LICENSE), cargo:phf_shared@0.13.1 (LICENSE)
 
 The MIT License (MIT)
@@ -14290,7 +13665,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 180
+Notice 173
 Used by: cargo:plist@1.10.1 (LICENCE)
 
 Copyright (c) 2015 Edward Barnard
@@ -14315,7 +13690,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 181
+Notice 174
 Used by: cargo:png@0.17.16 (LICENSE-MIT), cargo:png@0.18.1 (LICENSE-MIT)
 
 Copyright (c) 2015 nwin
@@ -14346,7 +13721,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 182
+Notice 175
 Used by: cargo:precomputed-hash@0.1.1 (LICENSE)
 
 MIT License
@@ -14373,7 +13748,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 183
+Notice 176
 Used by: cargo:proc-macro-error-attr@1.0.4 (LICENSE-APACHE), cargo:proc-macro-error@1.0.4 (LICENSE-APACHE)
 
 Apache License
@@ -14580,7 +13955,7 @@ limitations under the License.
 
 --------------------------------------------------------------------------------
 
-Notice 184
+Notice 177
 Used by: cargo:proc-macro-error-attr@1.0.4 (LICENSE-MIT), cargo:proc-macro-error@1.0.4 (LICENSE-MIT)
 
 MIT License
@@ -14607,7 +13982,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 185
+Notice 178
 Used by: cargo:quick-xml@0.42.0 (LICENSE-MIT.md)
 
 The MIT License (MIT)
@@ -14636,7 +14011,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 186
+Notice 179
 Used by: cargo:raw-window-handle@0.6.2 (LICENSE-MIT.md)
 
 MIT License
@@ -14663,7 +14038,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 187
+Notice 180
 Used by: cargo:raw-window-handle@0.6.2 (LICENSE-ZLIB.md)
 
 Copyright (c) 2020 Osspial
@@ -14680,7 +14055,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 --------------------------------------------------------------------------------
 
-Notice 188
+Notice 181
 Used by: cargo:redox_users@0.5.3 (LICENSE)
 
 The MIT License (MIT)
@@ -14707,7 +14082,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 189
+Notice 182
 Used by: cargo:reqwest@0.13.5 (LICENSE-APACHE)
 
 Apache License
@@ -14914,7 +14289,7 @@ limitations under the License.
 
 --------------------------------------------------------------------------------
 
-Notice 190
+Notice 183
 Used by: cargo:reqwest@0.13.5 (LICENSE-MIT)
 
 Copyright (c) 2016-2026 Sean McArthur
@@ -14939,7 +14314,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 191
+Notice 184
 Used by: cargo:rfd@0.16.0 (LICENSE)
 
 MIT License
@@ -14966,7 +14341,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 192
+Notice 185
 Used by: cargo:schemars@0.8.22 (LICENSE), cargo:schemars@0.9.0 (LICENSE), cargo:schemars@1.2.3 (LICENSE), cargo:schemars_derive@0.8.22 (LICENSE)
 
 MIT License
@@ -14993,7 +14368,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 193
+Notice 186
 Used by: cargo:serialize-to-javascript-impl@0.1.2 (LICENSE-MIT), cargo:serialize-to-javascript@0.1.2 (LICENSE-MIT)
 
 MIT License
@@ -15020,7 +14395,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 194
+Notice 187
 Used by: cargo:signal-hook-registry@1.4.8 (LICENSE-MIT), cargo:signal-hook@0.4.5 (LICENSE-MIT)
 
 Copyright (c) 2017 tokio-jsonrpc developers
@@ -15051,7 +14426,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 195
+Notice 188
 Used by: cargo:simd-adler32@0.3.10 (LICENSE.md)
 
 MIT License
@@ -15078,7 +14453,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 196
+Notice 189
 Used by: cargo:siphasher@1.0.4 (COPYING)
 
 Copyright 2012-2016 The Rust Project Developers.
@@ -15091,7 +14466,7 @@ option.
 
 --------------------------------------------------------------------------------
 
-Notice 197
+Notice 190
 Used by: cargo:softbuffer@0.4.8 (LICENSE-APACHE)
 
 Apache License
@@ -15298,7 +14673,7 @@ Apache License
 
 --------------------------------------------------------------------------------
 
-Notice 198
+Notice 191
 Used by: cargo:softbuffer@0.4.8 (LICENSE-MIT)
 
 Copyright 2022 Kirill Chibisov
@@ -15323,7 +14698,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 199
+Notice 192
 Used by: cargo:stable_deref_trait@1.2.1 (LICENSE-MIT)
 
 Copyright (c) 2017 Robert Grosse
@@ -15354,7 +14729,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 200
+Notice 193
 Used by: cargo:swift-rs@1.0.9 (LICENSE-APACHE)
 
 Apache License
@@ -15561,7 +14936,7 @@ Apache License
 
 --------------------------------------------------------------------------------
 
-Notice 201
+Notice 194
 Used by: cargo:swift-rs@1.0.9 (LICENSE-MIT)
 
 Copyright (c) 2023 The swift-rs Developers
@@ -15586,7 +14961,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 202
+Notice 195
 Used by: cargo:synstructure@0.14.0 (LICENSE)
 
 Copyright 2016 Nika Layzell
@@ -15599,7 +14974,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 --------------------------------------------------------------------------------
 
-Notice 203
+Notice 196
 Used by: cargo:tao-macros@0.1.4 (LICENSE-MIT)
 
 MIT License
@@ -15626,7 +15001,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 204
+Notice 197
 Used by: cargo:tao-macros@0.1.4 (LICENSE.spdx)
 
 SPDXVersion: SPDX-2.1
@@ -15651,7 +15026,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 --------------------------------------------------------------------------------
 
-Notice 205
+Notice 198
 Used by: cargo:tao@0.37.1 (LICENSE.spdx)
 
 SPDXVersion: SPDX-2.1
@@ -15675,7 +15050,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 --------------------------------------------------------------------------------
 
-Notice 206
+Notice 199
 Used by: cargo:tauri-codegen@2.7.3 (LICENSE-MIT), cargo:tauri-macros@2.7.3 (LICENSE-MIT), cargo:tauri-runtime-wry@2.12.2 (LICENSE-MIT), cargo:tauri-runtime@2.12.2 (LICENSE-MIT), cargo:tauri-utils@2.10.2 (LICENSE-MIT), cargo:tauri@2.12.4 (LICENSE-MIT), npm:@tauri-apps/api@2.12.4 (LICENSE-MIT)
 
 MIT License
@@ -15702,8 +15077,8 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 207
-Used by: cargo:tauri-plugin-dialog@2.8.3 (LICENSE.spdx), cargo:tauri-plugin-fs@2.7.1 (LICENSE.spdx), cargo:tauri-plugin-opener@2.5.5 (LICENSE.spdx), cargo:tauri-plugin-shell@2.3.6 (LICENSE.spdx), npm:@tauri-apps/plugin-dialog@2.8.3 (LICENSE.spdx), npm:@tauri-apps/plugin-fs@2.7.1 (LICENSE.spdx), npm:@tauri-apps/plugin-opener@2.5.5 (LICENSE.spdx)
+Notice 200
+Used by: cargo:tauri-plugin-dialog@2.8.3 (LICENSE.spdx), cargo:tauri-plugin-fs@2.7.1 (LICENSE.spdx), cargo:tauri-plugin-shell@2.3.6 (LICENSE.spdx), npm:@tauri-apps/plugin-dialog@2.8.3 (LICENSE.spdx), npm:@tauri-apps/plugin-fs@2.7.1 (LICENSE.spdx)
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
@@ -15728,7 +15103,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 --------------------------------------------------------------------------------
 
-Notice 208
+Notice 201
 Used by: cargo:tendril@0.5.1 (LICENSE-MIT)
 
 Copyright (c) 2015 Keegan McAllister
@@ -15759,7 +15134,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 209
+Notice 202
 Used by: cargo:tokio-macros@2.7.2 (LICENSE)
 
 MIT License
@@ -15787,7 +15162,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 210
+Notice 203
 Used by: cargo:tokio-util@0.7.20 (LICENSE), cargo:tokio@1.53.3 (LICENSE)
 
 MIT License
@@ -15814,7 +15189,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 211
+Notice 204
 Used by: cargo:tower-http@0.6.11 (LICENSE)
 
 Copyright (c) 2019-2021 Tower Contributors
@@ -15845,7 +15220,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 212
+Notice 205
 Used by: cargo:tower-layer@0.3.3 (LICENSE), cargo:tower-service@0.3.3 (LICENSE), cargo:tower@0.5.3 (LICENSE)
 
 Copyright (c) 2019 Tower Contributors
@@ -15876,8 +15251,8 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 213
-Used by: cargo:tracing-attributes@0.1.31 (LICENSE), cargo:tracing-core@0.1.36 (LICENSE), cargo:tracing@0.1.44 (LICENSE)
+Notice 206
+Used by: cargo:tracing-core@0.1.36 (LICENSE), cargo:tracing@0.1.44 (LICENSE)
 
 Copyright (c) 2019 Tokio Contributors
 
@@ -15907,7 +15282,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 214
+Notice 207
 Used by: cargo:tray-icon@0.25.1 (LICENSE.spdx)
 
 SPDXVersion: SPDX-2.1
@@ -15932,7 +15307,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 --------------------------------------------------------------------------------
 
-Notice 215
+Notice 208
 Used by: cargo:try-lock@0.2.5 (LICENSE)
 
 Copyright (c) 2018-2023 Sean McArthur
@@ -15958,34 +15333,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 216
-Used by: cargo:uds_windows@1.2.1 (LICENSE)
-
-MIT License
-
-    Copyright (c) Microsoft Corporation. All rights reserved.
-
-    Permission is hereby granted, free of charge, to any person obtaining a copy
-    of this software and associated documentation files (the "Software"), to deal
-    in the Software without restriction, including without limitation the rights
-    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-    copies of the Software, and to permit persons to whom the Software is
-    furnished to do so, subject to the following conditions:
-
-    The above copyright notice and this permission notice shall be included in all
-    copies or substantial portions of the Software.
-
-    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-    SOFTWARE
-
---------------------------------------------------------------------------------
-
-Notice 217
+Notice 209
 Used by: cargo:urlpattern@0.6.0 (LICENSE)
 
 MIT License
@@ -16012,7 +15360,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 218
+Notice 210
 Used by: cargo:uuid@1.28.0 (LICENSE-MIT)
 
 Copyright (c) 2014 The Rust Project Developers
@@ -16044,7 +15392,7 @@ DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 219
+Notice 211
 Used by: cargo:want@0.3.2 (LICENSE)
 
 Copyright (c) 2018-2019 Sean McArthur
@@ -16069,7 +15417,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 220
+Notice 212
 Used by: cargo:webkit2gtk-sys@2.0.2 (LICENSE)
 
 Copyright (c) 2016 Boucher, Antoni <bouanto@zoho.com>
@@ -16093,7 +15441,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 221
+Notice 213
 Used by: cargo:webkit2gtk@2.0.2 (LICENSE)
 
 Copyright (c) 2016 Boucher, Antoni <bouanto@zoho.com>
@@ -16119,7 +15467,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 222
+Notice 214
 Used by: cargo:window-vibrancy@0.8.1 (LICENSE-MIT)
 
 MIT License
@@ -16146,7 +15494,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 223
+Notice 215
 Used by: cargo:window-vibrancy@0.8.1 (LICENSE.spdx)
 
 SPDXVersion: SPDX-2.1
@@ -16171,7 +15519,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 --------------------------------------------------------------------------------
 
-Notice 224
+Notice 216
 Used by: cargo:wry@0.57.0 (LICENSE-MIT)
 
 MIT License
@@ -16198,7 +15546,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 225
+Notice 217
 Used by: cargo:wry@0.57.0 (LICENSE.spdx)
 
 SPDXVersion: SPDX-2.1
@@ -16224,38 +15572,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 --------------------------------------------------------------------------------
 
-Notice 226
-Used by: cargo:zbus@5.13.2 (LICENSE), cargo:zbus_macros@5.13.2 (LICENSE), cargo:zbus_names@4.3.1 (LICENSE), cargo:zvariant@5.9.2 (LICENSE), cargo:zvariant_derive@5.9.2 (LICENSE)
-
-Copyright (c) 2024 Zeeshan Ali Khan & zbus contributors
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
---------------------------------------------------------------------------------
-
-Notice 227
+Notice 218
 Used by: cargo:zlib-rs@0.6.8 (LICENSE)
 
 (C) 2024 Trifecta Tech Foundation 
@@ -16280,7 +15597,7 @@ freely, subject to the following restrictions:
 
 --------------------------------------------------------------------------------
 
-Notice 228
+Notice 219
 Used by: npm:@dimforge/rapier2d-compat@0.0.0-b716d37-20260925 (LICENSE)
 
 Apache License
@@ -16487,7 +15804,7 @@ Apache License
 
 --------------------------------------------------------------------------------
 
-Notice 229
+Notice 220
 Used by: npm:@fontsource-variable/space-grotesk@5.3.0 (LICENSE)
 
 Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
@@ -16586,7 +15903,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 230
+Notice 221
 Used by: npm:@pixi/ui@2.4.1 (LICENSE)
 
 MIT License
@@ -16613,7 +15930,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 231
+Notice 222
 Used by: npm:@tauri-apps/api@2.12.4 (LICENSE.spdx)
 
 SPDXVersion: SPDX-2.1
@@ -16639,7 +15956,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 --------------------------------------------------------------------------------
 
-Notice 232
+Notice 223
 Used by: npm:@webgpu/types@0.1.74 (LICENSE)
 
 Copyright 2022 WebGPU Developers
@@ -16671,7 +15988,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 --------------------------------------------------------------------------------
 
-Notice 233
+Notice 224
 Used by: npm:@xmldom/xmldom@0.8.15 (LICENSE)
 
 Copyright 2019 - present Christopher J. Brody and other contributors, as listed in: https://github.com/xmldom/xmldom/graphs/contributors
@@ -16685,7 +16002,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 --------------------------------------------------------------------------------
 
-Notice 234
+Notice 225
 Used by: npm:earcut@3.2.4 (LICENSE)
 
 ISC License
@@ -16706,7 +16023,7 @@ THIS SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 235
+Notice 226
 Used by: npm:eventemitter3@5.0.4 (LICENSE)
 
 The MIT License (MIT)
@@ -16733,7 +16050,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 236
+Notice 227
 Used by: npm:gifenc@1.0.3 (LICENSE.md)
 
 The MIT License (MIT)
@@ -16759,7 +16076,7 @@ OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 237
+Notice 228
 Used by: npm:gifuct-js@2.1.2 (LICENSE), npm:js-binary-schema-parser@2.0.3 (LICENSE)
 
 The MIT License (MIT)
@@ -16786,7 +16103,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 238
+Notice 229
 Used by: npm:ismobilejs@1.1.1 (LICENSE)
 
 MIT License
@@ -16813,7 +16130,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 239
+Notice 230
 Used by: npm:parse-svg-path@0.2.0 (LICENSE)
 
 The MIT License
@@ -16841,7 +16158,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 240
+Notice 231
 Used by: npm:pixi.js@8.22.0 (LICENSE)
 
 The MIT License
@@ -16868,7 +16185,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-Notice 241
+Notice 232
 Used by: npm:tiny-lru@11.4.7 (LICENSE)
 
 Copyright (c) 2026, Jason Mulligan
@@ -16901,7 +16218,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 --------------------------------------------------------------------------------
 
-Notice 242
+Notice 233
 Used by: npm:tweedle.js@2.1.0 (LICENSE.md)
 
 The MIT License

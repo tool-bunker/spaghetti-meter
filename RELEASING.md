@@ -57,6 +57,7 @@ Density-aware scoring requires JSON report schema 3, `sourceMetrics.schemaVersio
    npm test
    npm run licenses:check
    npm run build
+   cargo audit --file src-tauri/Cargo.lock --deny yanked
    cargo fmt --manifest-path src-tauri/Cargo.toml --all -- --check
    cargo clippy --manifest-path src-tauri/Cargo.toml --all-targets --all-features --locked -- -D warnings
    cargo test --manifest-path src-tauri/Cargo.toml --all-targets --all-features --locked

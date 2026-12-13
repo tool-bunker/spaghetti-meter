@@ -1,12 +1,10 @@
-import { openUrl } from "@tauri-apps/plugin-opener";
+import { invoke } from "@tauri-apps/api/core";
 import { Container, Graphics, Text, type TextStyleOptions } from "pixi.js";
 import { UiButton } from "../ui/UiButton";
 import { BACKGROUND_GLOWS, COLORS, FONTS } from "../ui/theme";
 
 const BOLD_FONT_WEIGHT = "bold";
 const COMPACT_LAYOUT_MAX_WIDTH = 700;
-
-const CODE_BUSTER_REPOSITORY_URL = "https://github.com/tool-bunker/code-buster";
 
 export class InfoScene extends Container {
   private readonly background = new Graphics();
@@ -60,7 +58,7 @@ export class InfoScene extends Container {
       accessibleLabel: "Open the Code Buster repository on GitHub",
       variant: "text",
       onPress: () => {
-        void openUrl(CODE_BUSTER_REPOSITORY_URL);
+        void invoke("open_code_buster_repository");
       },
     });
     this.licenseButton = new UiButton({

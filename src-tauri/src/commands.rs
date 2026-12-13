@@ -9,6 +9,12 @@ use tokio::sync::oneshot;
 
 use crate::analysis::{ScanReport, parse_report};
 
+#[tauri::command]
+pub fn open_code_buster_repository() -> Result<(), String> {
+    open::that_detached("https://github.com/tool-bunker/code-buster")
+        .map_err(|error| error.to_string())
+}
+
 #[derive(Default)]
 pub struct ScanState {
     active: Mutex<HashMap<String, oneshot::Sender<()>>>,

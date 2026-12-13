@@ -4,6 +4,11 @@ All notable changes to Spaghetti Meter are documented here. The format follows [
 
 ## [Unreleased]
 
+### Maintenance
+
+- Audit the desktop Rust lockfile in CI for vulnerabilities and yanked releases. Update Serde and `pin-project-lite` to replace four yanked versions.
+- Open the Code Buster link through a dedicated native command, removing the opener plugin and its unused Linux D-Bus dependencies.
+
 ## [0.1.8] - 2026-12-13
 
 ### Changed

@@ -47,11 +47,14 @@ npm run licenses:check
 npm run build
 ```
 
-Run the Rust checks:
+Install the same audit tool as CI once with `cargo install cargo-audit --version 0.22.2 --locked`. Run the Rust checks from the repository root:
 
 ```sh
+cargo audit --file src-tauri/Cargo.lock --deny yanked
 cargo test --manifest-path src-tauri/Cargo.toml --all-targets --all-features --locked
 ```
+
+The audit fails on vulnerabilities and yanked releases. Review other warnings in the log. Use `cargo tree --manifest-path src-tauri/Cargo.toml --locked --target all -i <crate>` to trace transitive dependencies. The lockfile can include optional dependencies outside the active tree.
 
 If a change affects one specific path, also include a focused reproduction or smoke check that proves that behavior.
 
