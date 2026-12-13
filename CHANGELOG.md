@@ -4,6 +4,12 @@ All notable changes to Spaghetti Meter are documented here. The format follows [
 
 ## [Unreleased]
 
+## [0.1.8] - 2026-12-13
+
+### Changed
+
+- Bundle Code Buster 1.0.1 and use the matching CI review Action. Scans are faster, and more precise import checks may change scores for Go projects. The scoring formula is unchanged.
+
 ## [0.1.7] - 2026-12-12
 
 ### Changed
