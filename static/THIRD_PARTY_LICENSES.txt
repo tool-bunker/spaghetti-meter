@@ -641,9 +641,9 @@ COMPONENT INVENTORY
   License: MIT
   Source: https://crates.io/crates/zmij/1.0.23 (https://github.com/dtolnay/zmij)
   Authors: David Tolnay <dtolnay@gmail.com>
-- bundled:code-buster@1.0.2
+- bundled:code-buster@1.1.0
   License: MIT
-  Source: https://github.com/tool-bunker/code-buster/releases/tag/v1.0.2
+  Source: https://github.com/tool-bunker/code-buster/releases/tag/v1.1.0
 - cargo:adler2@2.0.1
   License: 0BSD OR MIT OR Apache-2.0
   Source: https://crates.io/crates/adler2/2.0.1 (https://github.com/oyvindln/adler2)
@@ -9075,7 +9075,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 --------------------------------------------------------------------------------
 
 Notice 89
-Used by: bundled:code-buster@1.0.2 (LICENSE)
+Used by: bundled:code-buster@1.1.0 (LICENSE)
 
 MIT License
 
