@@ -18,7 +18,7 @@
     "tauri": "tauri"
   },
   "config": {
-    "codeBusterVersion": "1.1.0"
+    "codeBusterVersion": "1.2.0"
   },
   "license": "MIT",
   "dependencies": {

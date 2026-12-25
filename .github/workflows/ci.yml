@@ -98,7 +98,7 @@ jobs:
       # This scan needs neither npm dependencies nor GUI/native build packages.
       - name: Review Rust and supported frontend source
         id: review
-        uses: tool-bunker/code-buster@2b4e70fb8008930700964479557e2f99371b5731 # v1.1.0
+        uses: tool-bunker/code-buster@ecfea9dbdd003d4dfb4e9eaa8aba57a278bc4845 # v1.2.0
         with:
           advisory: 'true'
           fail-on-issues: 'false'
